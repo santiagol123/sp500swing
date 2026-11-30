@@ -1,6 +1,6 @@
 {
-  "computed_at": "2026-11-30T08:45:59.950Z",
-  "market_date": "2026-11-27",
+  "computed_at": "2026-11-30T22:45:45.191Z",
+  "market_date": "2026-11-30",
   "signals": [
     {
       "ticker": "COHR",
@@ -9,24 +9,24 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "COMPRAR_LIMITADA",
-      "reason": "3 insiders compraron 51,091,859 USD entre 2026-11-09 y 2026-11-23",
+      "reason": "3 insiders compraron 53,293,152 USD entre 2026-11-09 y 2026-11-25",
       "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 223.79,
-      "entry_zone_low": 220.43314999999998,
-      "entry_zone_high": 228.26579999999998,
-      "invalid_below_price": 199.1731,
-      "target_price": 273.0238,
+      "last_close": 242.64,
+      "entry_zone_low": 239.00039999999998,
+      "entry_zone_high": 247.4928,
+      "invalid_below_price": 215.9496,
+      "target_price": 296.02079999999995,
       "risk_reward_ratio": 2.000000000000001,
       "size_pct": 0.05,
       "authorized": true,
-      "opt_score": 70.7,
+      "opt_score": 73.3,
       "meta": {
         "insider_count": 3,
-        "buy_count": 4,
-        "total_value_usd": 51091859,
+        "buy_count": 5,
+        "total_value_usd": 53293152,
         "first_buy": "2026-11-09",
-        "last_buy": "2026-11-23",
-        "stale_days": 7,
+        "last_buy": "2026-11-25",
+        "stale_days": 5,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -72,8 +72,96 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 50.81387979469133,
-        "volatility_20d": 1.5114043568941298
+        "rsi14": 55.26765903764629,
+        "volatility_20d": 1.4748271567111242
+      }
+    },
+    {
+      "ticker": "ETN",
+      "name": "Eaton Corporation",
+      "sector": "Industrials",
+      "strategy": "insider",
+      "family": "INSIDER_CLUSTER",
+      "action": "COMPRAR_LIMITADA",
+      "reason": "4 insiders compraron 820,479 USD entre 2026-11-16 y 2026-11-25",
+      "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
+      "last_close": 330.46,
+      "entry_zone_low": 325.50309999999996,
+      "entry_zone_high": 337.06919999999997,
+      "invalid_below_price": 296.64214582398745,
+      "target_price": 398.09570835202504,
+      "risk_reward_ratio": 2,
+      "size_pct": 0.05,
+      "authorized": true,
+      "opt_score": 66.1,
+      "meta": {
+        "insider_count": 4,
+        "buy_count": 5,
+        "total_value_usd": 820479,
+        "first_buy": "2026-11-16",
+        "last_buy": "2026-11-25",
+        "stale_days": 5,
+        "bootstrap_signal": false,
+        "insiders": [
+          {
+            "name": "Trabacchin Andrea",
+            "title": "See Remarks below.",
+            "shares": 1650,
+            "value_usd": 504257,
+            "date": "2026-11-25",
+            "filing_date": "2026-11-30",
+            "filing_datetime": "2026-11-30T21:15:11.000Z",
+            "source": "sec_edgar",
+            "is_officer": true,
+            "is_director": false,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          },
+          {
+            "name": "RUIZ STERNADT PAULO",
+            "title": "See Remarks below.",
+            "shares": 300,
+            "value_usd": 96789,
+            "date": "2026-11-20",
+            "filing_date": "2026-11-23",
+            "filing_datetime": "2026-11-23T21:15:37.000Z",
+            "source": "sec_edgar",
+            "is_officer": true,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          },
+          {
+            "name": "Foster David B",
+            "title": "See Remarks below.",
+            "shares": 200,
+            "value_usd": 69248,
+            "date": "2026-11-16",
+            "filing_date": "2026-11-17",
+            "filing_datetime": "2026-11-17T21:15:17.000Z",
+            "source": "sec_edgar",
+            "is_officer": true,
+            "is_director": false,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          },
+          {
+            "name": "Johnson Gerald",
+            "title": "Director",
+            "shares": 300,
+            "value_usd": 101646,
+            "date": "2026-11-16",
+            "filing_date": "2026-11-17",
+            "filing_datetime": "2026-11-17T21:15:53.000Z",
+            "source": "sec_edgar",
+            "is_officer": false,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          }
+        ],
+        "rsi14": 42.56050258546647,
+        "volatility_20d": 0.7384221885490995
       }
     },
     {
@@ -85,12 +173,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-09-30, demasiado antiguo (61 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 235.27,
-      "entry_zone_low": 231.74095,
-      "entry_zone_high": 239.9754,
-      "invalid_below_price": 221.1538,
-      "target_price": 263.5024,
-      "risk_reward_ratio": 1.999999999999999,
+      "last_close": 233.24,
+      "entry_zone_low": 229.7414,
+      "entry_zone_high": 237.90480000000002,
+      "invalid_below_price": 219.2456,
+      "target_price": 261.22880000000004,
+      "risk_reward_ratio": 2,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 58.1,
@@ -258,8 +346,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 67.80411455092165,
-        "volatility_20d": 0.19966606540413395
+        "rsi14": 63.413099856759715,
+        "volatility_20d": 0.2039108775530001
       }
     },
     {
@@ -271,13 +359,13 @@
       "action": "COMPRAR_LIMITADA",
       "reason": "3 insiders compraron 2,008,915 USD entre 2026-10-30 y 2026-11-17",
       "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 167.24,
-      "entry_zone_low": 164.7314,
-      "entry_zone_high": 170.5848,
-      "invalid_below_price": 157.2056,
-      "target_price": 187.30880000000002,
-      "risk_reward_ratio": 2.000000000000001,
-      "size_pct": 0.1,
+      "last_close": 171.02,
+      "entry_zone_low": 168.4547,
+      "entry_zone_high": 174.4404,
+      "invalid_below_price": 160.7588,
+      "target_price": 191.54240000000004,
+      "risk_reward_ratio": 2.0000000000000013,
+      "size_pct": 0.07,
       "authorized": true,
       "opt_score": 52.7,
       "meta": {
@@ -332,8 +420,68 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 43.82957114199105,
-        "volatility_20d": 0.299502974206921
+        "rsi14": 49.18204098675574,
+        "volatility_20d": 0.3106045557854369
+      }
+    },
+    {
+      "ticker": "BG",
+      "name": "Bunge Global",
+      "sector": "Consumer Staples",
+      "strategy": "insider",
+      "family": "INSIDER_CLUSTER",
+      "action": "ESPERAR_LIMITE_CARTERA",
+      "reason": "2 insiders compraron 1,833,457 USD entre 2026-11-19 y 2026-11-25 | bloqueada por limite diario o de sector",
+      "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
+      "last_close": 89.43,
+      "entry_zone_low": 88.08855000000001,
+      "entry_zone_high": 91.21860000000001,
+      "invalid_below_price": 83.62378525591167,
+      "target_price": 101.04242948817668,
+      "risk_reward_ratio": 2.0000000000000013,
+      "size_pct": 0,
+      "authorized": false,
+      "opt_score": 52.6,
+      "meta": {
+        "insider_count": 2,
+        "buy_count": 3,
+        "total_value_usd": 1833457,
+        "first_buy": "2026-11-19",
+        "last_buy": "2026-11-25",
+        "stale_days": 5,
+        "bootstrap_signal": false,
+        "insiders": [
+          {
+            "name": "Mahoney Christopher",
+            "title": "Director",
+            "shares": 12500,
+            "value_usd": 1161650,
+            "date": "2026-11-19",
+            "filing_date": "2026-11-23",
+            "filing_datetime": "2026-11-23T16:50:48.000Z",
+            "source": "sec_edgar",
+            "is_officer": false,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          },
+          {
+            "name": "Zenuk Mark N",
+            "title": "Director",
+            "shares": 2500,
+            "value_usd": 229957,
+            "date": "2026-11-24",
+            "filing_date": "2026-11-25",
+            "filing_datetime": "2026-11-25T22:45:32.000Z",
+            "source": "sec_edgar",
+            "is_officer": false,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          }
+        ],
+        "rsi14": 38.937454587369835,
+        "volatility_20d": 0.4684761145282024
       }
     },
     {
@@ -342,17 +490,17 @@
       "sector": "Energy",
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
-      "action": "COMPRAR_LIMITADA",
-      "reason": "2 insiders compraron 1,629,991 USD entre 2026-11-19 y 2026-11-24",
+      "action": "ESPERAR_LIMITE_CARTERA",
+      "reason": "2 insiders compraron 1,629,991 USD entre 2026-11-19 y 2026-11-24 | bloqueada por limite diario o de sector",
       "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 67.13,
-      "entry_zone_low": 66.12304999999999,
-      "entry_zone_high": 68.4726,
-      "invalid_below_price": 63.10219999999999,
-      "target_price": 75.18560000000001,
-      "risk_reward_ratio": 1.9999999999999987,
-      "size_pct": 0.07,
-      "authorized": true,
+      "last_close": 67.66,
+      "entry_zone_low": 66.6451,
+      "entry_zone_high": 69.0132,
+      "invalid_below_price": 63.60039999999999,
+      "target_price": 75.7792,
+      "risk_reward_ratio": 2,
+      "size_pct": 0,
+      "authorized": false,
       "opt_score": 50.3,
       "meta": {
         "insider_count": 2,
@@ -392,8 +540,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 46.05880800305143,
-        "volatility_20d": 0.41072131846468574
+        "rsi14": 47.968328330713014,
+        "volatility_20d": 0.4132078458927175
       }
     },
     {
@@ -405,12 +553,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-10-26, demasiado antiguo (35 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 241.84,
-      "entry_zone_low": 238.2124,
-      "entry_zone_high": 246.67680000000001,
-      "invalid_below_price": 227.11200018952792,
-      "target_price": 271.2959996209442,
-      "risk_reward_ratio": 2.0000000000000013,
+      "last_close": 238.35,
+      "entry_zone_low": 234.77474999999998,
+      "entry_zone_high": 243.117,
+      "invalid_below_price": 224.04899999999998,
+      "target_price": 266.952,
+      "risk_reward_ratio": 1.9999999999999996,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -452,8 +600,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 53.553275718564905,
-        "volatility_20d": 0.4394335639782382
+        "rsi14": 51.11422191273542,
+        "volatility_20d": 0.40749145626940086
       }
     },
     {
@@ -465,12 +613,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-09-10, demasiado antiguo (81 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 66.63,
-      "entry_zone_low": 65.63055,
-      "entry_zone_high": 67.9626,
-      "invalid_below_price": 62.63219999999999,
-      "target_price": 74.6256,
-      "risk_reward_ratio": 1.9999999999999991,
+      "last_close": 65.84,
+      "entry_zone_low": 64.8524,
+      "entry_zone_high": 67.1568,
+      "invalid_below_price": 61.8896,
+      "target_price": 73.74080000000001,
+      "risk_reward_ratio": 2.000000000000001,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -512,8 +660,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 46.34234171798986,
-        "volatility_20d": 0.3610079573674473
+        "rsi14": 43.893340229314035,
+        "volatility_20d": 0.3626964581911304
       }
     },
     {
@@ -525,12 +673,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-09-16, demasiado antiguo (75 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 62.28,
-      "entry_zone_low": 61.3458,
-      "entry_zone_high": 63.525600000000004,
-      "invalid_below_price": 58.5432,
-      "target_price": 69.7536,
-      "risk_reward_ratio": 2.0000000000000004,
+      "last_close": 60.82,
+      "entry_zone_low": 59.9077,
+      "entry_zone_high": 62.0364,
+      "invalid_below_price": 57.1708,
+      "target_price": 68.11840000000001,
+      "risk_reward_ratio": 2.0000000000000018,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 49.5,
@@ -586,142 +734,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 55.49726748858982,
-        "volatility_20d": 0.33039419867313746
-      }
-    },
-    {
-      "ticker": "BG",
-      "name": "Bunge Global",
-      "sector": "Consumer Staples",
-      "strategy": "insider",
-      "family": "INSIDER_CLUSTER",
-      "action": "ESPERAR_LIMITE_CARTERA",
-      "reason": "2 insiders compraron 1,391,607 USD entre 2026-11-19 y 2026-11-24 | bloqueada por limite diario o de sector",
-      "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 91.4,
-      "entry_zone_low": 90.02900000000001,
-      "entry_zone_high": 93.22800000000001,
-      "invalid_below_price": 85.51799220831785,
-      "target_price": 103.16401558336432,
-      "risk_reward_ratio": 2,
-      "size_pct": 0,
-      "authorized": false,
-      "opt_score": 49.1,
-      "meta": {
-        "insider_count": 2,
-        "buy_count": 2,
-        "total_value_usd": 1391607,
-        "first_buy": "2026-11-19",
-        "last_buy": "2026-11-24",
-        "stale_days": 6,
-        "bootstrap_signal": false,
-        "insiders": [
-          {
-            "name": "Zenuk Mark N",
-            "title": "Director",
-            "shares": 2500,
-            "value_usd": 229957,
-            "date": "2026-11-24",
-            "filing_date": "2026-11-25",
-            "filing_datetime": "2026-11-25T22:45:32.000Z",
-            "source": "sec_edgar",
-            "is_officer": false,
-            "is_director": true,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          },
-          {
-            "name": "Mahoney Christopher",
-            "title": "Director",
-            "shares": 12500,
-            "value_usd": 1161650,
-            "date": "2026-11-19",
-            "filing_date": "2026-11-23",
-            "filing_datetime": "2026-11-23T16:50:48.000Z",
-            "source": "sec_edgar",
-            "is_officer": false,
-            "is_director": true,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          }
-        ],
-        "rsi14": 41.58539092264691,
-        "volatility_20d": 0.46436233816993805
-      }
-    },
-    {
-      "ticker": "ETN",
-      "name": "Eaton Corporation",
-      "sector": "Industrials",
-      "strategy": "insider",
-      "family": "INSIDER_CLUSTER",
-      "action": "ESPERAR_LIMITE_CARTERA",
-      "reason": "3 insiders compraron 316,223 USD entre 2026-11-16 y 2026-11-20 | bloqueada por limite diario o de sector",
-      "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 325.92,
-      "entry_zone_low": 321.0312,
-      "entry_zone_high": 332.4384,
-      "invalid_below_price": 291.56387380545596,
-      "target_price": 394.6322523890882,
-      "risk_reward_ratio": 2.000000000000001,
-      "size_pct": 0,
-      "authorized": false,
-      "opt_score": 41.7,
-      "meta": {
-        "insider_count": 3,
-        "buy_count": 4,
-        "total_value_usd": 316223,
-        "first_buy": "2026-11-16",
-        "last_buy": "2026-11-20",
-        "stale_days": 10,
-        "bootstrap_signal": false,
-        "insiders": [
-          {
-            "name": "RUIZ STERNADT PAULO",
-            "title": "See Remarks below.",
-            "shares": 300,
-            "value_usd": 96789,
-            "date": "2026-11-20",
-            "filing_date": "2026-11-23",
-            "filing_datetime": "2026-11-23T21:15:37.000Z",
-            "source": "sec_edgar",
-            "is_officer": true,
-            "is_director": true,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          },
-          {
-            "name": "Foster David B",
-            "title": "See Remarks below.",
-            "shares": 200,
-            "value_usd": 69248,
-            "date": "2026-11-16",
-            "filing_date": "2026-11-17",
-            "filing_datetime": "2026-11-17T21:15:17.000Z",
-            "source": "sec_edgar",
-            "is_officer": true,
-            "is_director": false,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          },
-          {
-            "name": "Johnson Gerald",
-            "title": "Director",
-            "shares": 300,
-            "value_usd": 101646,
-            "date": "2026-11-16",
-            "filing_date": "2026-11-17",
-            "filing_datetime": "2026-11-17T21:15:53.000Z",
-            "source": "sec_edgar",
-            "is_officer": false,
-            "is_director": true,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          }
-        ],
-        "rsi14": 40.73474267244854,
-        "volatility_20d": 0.7606253005950886
+        "rsi14": 49.26116544804187,
+        "volatility_20d": 0.3385186878313103
       }
     },
     {
@@ -733,12 +747,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-12, demasiado antiguo (18 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 561.74,
-      "entry_zone_low": 553.3139,
-      "entry_zone_high": 572.9748000000001,
-      "invalid_below_price": 514.2915709218714,
-      "target_price": 656.6368581562572,
-      "risk_reward_ratio": 2.000000000000001,
+      "last_close": 572.28,
+      "entry_zone_low": 563.6958,
+      "entry_zone_high": 583.7256,
+      "invalid_below_price": 524.4039659656437,
+      "target_price": 668.0320680687124,
+      "risk_reward_ratio": 1.9999999999999978,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 32.8,
@@ -780,8 +794,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 39.62515979370901,
-        "volatility_20d": 0.609486482462352
+        "rsi14": 42.37882837700438,
+        "volatility_20d": 0.6036527565097071
       }
     },
     {
@@ -793,12 +807,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-06, demasiado antiguo (24 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 98.11,
-      "entry_zone_low": 96.63835,
-      "entry_zone_high": 100.0722,
-      "invalid_below_price": 91.6685797566243,
-      "target_price": 110.99284048675142,
-      "risk_reward_ratio": 2.0000000000000013,
+      "last_close": 96.48,
+      "entry_zone_low": 95.03280000000001,
+      "entry_zone_high": 98.40960000000001,
+      "invalid_below_price": 90.06628234418531,
+      "target_price": 109.30743531162939,
+      "risk_reward_ratio": 2.000000000000001,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 32.1,
@@ -840,8 +854,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 62.36896751326175,
-        "volatility_20d": 0.4737464271280639
+        "rsi14": 58.57929765436941,
+        "volatility_20d": 0.4796783665951452
       }
     },
     {
@@ -853,12 +867,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-10-27, demasiado antiguo (34 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 15.04,
-      "entry_zone_low": 14.8144,
-      "entry_zone_high": 15.3408,
-      "invalid_below_price": 14.137599999999999,
-      "target_price": 16.8448,
-      "risk_reward_ratio": 2.0000000000000013,
+      "last_close": 14.9,
+      "entry_zone_low": 14.6765,
+      "entry_zone_high": 15.198,
+      "invalid_below_price": 14.006,
+      "target_price": 16.688000000000002,
+      "risk_reward_ratio": 2.0000000000000018,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 27.9,
@@ -900,8 +914,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 44.56806683314835,
-        "volatility_20d": 0.27533898292801506
+        "rsi14": 42.30671152022015,
+        "volatility_20d": 0.27436267136689413
       }
     }
   ],
@@ -909,16 +923,16 @@
   "diagnostics": {
     "universe_source": "wikipedia",
     "universe_count": 503,
-    "elapsed_ms": 63843,
+    "elapsed_ms": 96899,
     "cache_only": false,
     "bootstrap_signals": false,
-    "companies_with_buys": 69,
+    "companies_with_buys": 70,
     "clusters_found": 12,
     "signals_fresh": 3,
     "portfolio_entry_count": 3,
     "price_download_failed": 0,
-    "filings_seen": 6089,
-    "filings_fetched": 0,
+    "filings_seen": 6156,
+    "filings_fetched": 67,
     "missing_cik": 0,
     "scanned": 503,
     "reentry_blocked_count": 0,

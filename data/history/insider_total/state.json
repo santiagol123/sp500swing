@@ -1,7 +1,7 @@
 {
   "workspace": "insider_total",
   "created_at": "2026-08-10T00:00:00.000Z",
-  "updated_at": "2026-11-30T08:46:07.718Z",
+  "updated_at": "2026-11-30T22:45:52.834Z",
   "initial_equity": 100000,
   "cash": 99509.8768299904,
   "positions": [],
@@ -3133,10 +3133,16 @@
       "equity": 99509.88,
       "cash": 99509.88,
       "open_positions": 0
+    },
+    {
+      "date": "2026-11-30",
+      "equity": 99509.88,
+      "cash": 99509.88,
+      "open_positions": 0
     }
   ],
-  "tracked_days": 78,
-  "last_market_date": "2026-11-27",
+  "tracked_days": 79,
+  "last_market_date": "2026-11-30",
   "rejected_signal_observations": [
     {
       "key": "INTC:2026-08-14:ESPERAR_CONFIRMACION_TECNICA",
@@ -3717,14 +3723,17 @@
       "reason": "2 insiders compraron 3,298,594 USD entre 2026-11-11 y 2026-11-20 | fuentes: Dataroma 2 + SEC EDGAR 3 | Flujo Dataroma semanal: compras 1,196,150 USD vs ventas 0 USD (sin ventas recientes); neto comprador 1,196,150 USD. Compras publicadas el 2026-11-23: 701,306 USD. | filtro S&P 500: menos de 2 insiders y compra senior individual < 500,000 USD; importe publicado en 3 dias < 250,000 USD; sin CEO/CFO/officer/director claro; volatilidad 20d 60% > 60%; rebote debil: RSI 31.2 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -10.1%, 1m -18.5%, RSI 31.2); esperar confirmacion",
       "entry_date": "2026-11-23",
       "entry_price": 6.33,
-      "latest_date": "2026-11-27",
-      "latest_price": 6.62,
-      "return_pct": 0.045814,
+      "latest_date": "2026-11-30",
+      "latest_price": 6.54,
+      "return_pct": 0.033175,
       "mae_pct": -0.007899,
-      "mfe_pct": 0.060032,
-      "status": "TRACKING",
+      "mfe_pct": 0.06872,
+      "status": "COMPLETE",
       "signal_event_date": "2026-11-23",
-      "first_detected_at": "2026-11-24T04:55:30.514Z"
+      "first_detected_at": "2026-11-24T04:55:30.514Z",
+      "exit_date": "2026-11-30",
+      "exit_price": 6.54,
+      "exit_reason": "SHADOW_TIME_EXIT"
     },
     {
       "key": "ETN:2026-11-23:ESPERAR_CONFIRMACION_TECNICA",
@@ -3774,14 +3783,17 @@
       "reason": "2 insiders compraron 1,629,991 USD entre 2026-11-19 y 2026-11-24 | fuentes: SEC EDGAR 3 | Flujo Dataroma semanal: compras 1,629,991 USD vs ventas 0 USD (sin ventas recientes); neto comprador 1,629,991 USD. Compras publicadas el 2026-11-25: 978,650 USD. | filtro S&P 500: menos de 2 insiders y compra senior individual < 500,000 USD; rebote debil: RSI 44.1 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -1.0%, 1m -10.1%, RSI 44.1); esperar confirmacion",
       "entry_date": "2026-11-25",
       "entry_price": 66.59,
-      "latest_date": "2026-11-27",
-      "latest_price": 67.13,
-      "return_pct": 0.008109,
+      "latest_date": "2026-11-30",
+      "latest_price": 67.66,
+      "return_pct": 0.016068,
       "mae_pct": 0.003003,
-      "mfe_pct": 0.016819,
-      "status": "TRACKING",
+      "mfe_pct": 0.022676,
+      "status": "COMPLETE",
       "signal_event_date": "2026-11-25",
-      "first_detected_at": "2026-11-25T20:00:33.307Z"
+      "first_detected_at": "2026-11-25T20:00:33.307Z",
+      "exit_date": "2026-11-30",
+      "exit_price": 67.66,
+      "exit_reason": "SHADOW_TIME_EXIT"
     },
     {
       "key": "COHR:2026-11-25:ESPERAR_CONFIRMACION_TECNICA",
@@ -3791,14 +3803,17 @@
       "reason": "4 insiders compraron 71,030,274 USD entre 2026-11-09 y 2026-11-24 | fuentes: Dataroma 8 + SEC EDGAR 4 | Flujo Dataroma semanal: compras 49,871,574 USD vs ventas 0 USD (sin ventas recientes); neto comprador 49,871,574 USD. Compras publicadas el 2026-11-25: 34,652,890 USD. | filtro S&P 500: menos de 2 insiders y compra senior individual < 500,000 USD; volatilidad 20d 142% > 60%; rebote debil: RSI 43.1 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -7.8%, 1m -16.8%, RSI 43.1); esperar confirmacion",
       "entry_date": "2026-11-25",
       "entry_price": 196.19,
-      "latest_date": "2026-11-27",
-      "latest_price": 223.79,
-      "return_pct": 0.14068,
+      "latest_date": "2026-11-30",
+      "latest_price": 242.64,
+      "return_pct": 0.23676,
       "mae_pct": 0.056323,
-      "mfe_pct": 0.142719,
-      "status": "TRACKING",
+      "mfe_pct": 0.260819,
+      "status": "COMPLETE",
       "signal_event_date": "2026-11-25",
-      "first_detected_at": "2026-11-26T02:56:35.934Z"
+      "first_detected_at": "2026-11-26T02:56:35.934Z",
+      "exit_date": "2026-11-30",
+      "exit_price": 242.64,
+      "exit_reason": "SHADOW_TIME_EXIT"
     },
     {
       "key": "BG:2026-11-25:ESPERAR_CONFIRMACION_TECNICA",
@@ -3808,14 +3823,17 @@
       "reason": "3 insiders compraron 1,853,057 USD entre 2026-11-19 y 2026-11-24 | fuentes: SEC EDGAR 2 + Dataroma 1 | filtro S&P 500: gap de entrada 4.9% > 3.0%; caida acelerada bajo SMA20/SMA50 (1s -5.4%, 1m -12.4%, RSI 34.8); esperar confirmacion",
       "entry_date": "2026-11-25",
       "entry_price": 88.15,
-      "latest_date": "2026-11-27",
-      "latest_price": 91.4,
-      "return_pct": 0.036869,
+      "latest_date": "2026-11-30",
+      "latest_price": 89.43,
+      "return_pct": 0.014521,
       "mae_pct": 0.010096,
       "mfe_pct": 0.047419,
-      "status": "TRACKING",
+      "status": "COMPLETE",
       "signal_event_date": "2026-11-25",
-      "first_detected_at": "2026-11-26T02:56:35.934Z"
+      "first_detected_at": "2026-11-26T02:56:35.934Z",
+      "exit_date": "2026-11-30",
+      "exit_price": 89.43,
+      "exit_reason": "SHADOW_TIME_EXIT"
     },
     {
       "key": "SKYD:2026-11-27:ESPERAR_CONFIRMACION_TECNICA",
@@ -3825,14 +3843,51 @@
       "reason": "2 insiders compraron 3,498,239 USD entre 2026-11-11 y 2026-11-25 | fuentes: Dataroma 3 + SEC EDGAR 4 | filtro S&P 500: menos de 2 insiders y compra senior individual < 500,000 USD; importe publicado en 3 dias < 250,000 USD; sin CEO/CFO/officer/director claro; rebote debil: RSI 36.9 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s 4.4%, 1m -14.8%, RSI 36.9); esperar confirmacion",
       "entry_date": "2026-11-27",
       "entry_price": 6.62,
-      "latest_date": "2026-11-27",
-      "latest_price": 6.62,
+      "latest_date": "2026-11-30",
+      "latest_price": 6.54,
+      "return_pct": -0.02,
+      "mae_pct": -0.024819,
+      "mfe_pct": 0.021903,
+      "status": "COMPLETE",
+      "signal_event_date": "2026-11-27",
+      "first_detected_at": "2026-11-27T23:38:10.466Z",
+      "exit_date": "2026-11-30",
+      "exit_price": 6.4876,
+      "exit_reason": "SHADOW_STOP"
+    },
+    {
+      "key": "HOOD:2026-11-30:ESPERAR_CONFIRMACION_TECNICA",
+      "ticker": "HOOD",
+      "name": "Robinhood Markets",
+      "action": "ESPERAR_CONFIRMACION_TECNICA",
+      "reason": "Flujo Dataroma semanal: compras 14,996,970 USD vs ventas 0 USD (sin ventas recientes); neto comprador 14,996,970 USD. Compras publicadas el 2026-11-30: 14,996,970 USD. | filtro S&P 500: menos de 2 insiders y compra senior individual < 500,000 USD; volatilidad 20d 75% > 60%; rebote debil: RSI 36.7 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s 11.5%, 1m -24.3%, RSI 36.7); esperar confirmacion",
+      "entry_date": "2026-11-30",
+      "entry_price": 69.31,
+      "latest_date": "2026-11-30",
+      "latest_price": 69.31,
       "return_pct": 0,
       "mae_pct": 0,
       "mfe_pct": 0,
       "status": "TRACKING",
-      "signal_event_date": "2026-11-27",
-      "first_detected_at": "2026-11-27T23:38:10.466Z"
+      "signal_event_date": "2026-11-30",
+      "first_detected_at": "2026-11-30T22:45:52.827Z"
+    },
+    {
+      "key": "ETN:2026-11-30:ESPERAR_CONFIRMACION_TECNICA",
+      "ticker": "ETN",
+      "name": "Eaton Corporation",
+      "action": "ESPERAR_CONFIRMACION_TECNICA",
+      "reason": "4 insiders compraron 820,479 USD entre 2026-11-16 y 2026-11-25 | fuentes: SEC EDGAR 5 | Flujo Dataroma semanal: compras 504,256 USD vs ventas 0 USD (sin ventas recientes); neto comprador 504,256 USD. Compras publicadas el 2026-11-30: 504,256 USD. | filtro S&P 500: volatilidad 20d 74% > 60%; rebote debil: RSI 42.6 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s 6.1%, 1m -15.8%, RSI 42.6); esperar confirmacion",
+      "entry_date": "2026-11-30",
+      "entry_price": 330.46,
+      "latest_date": "2026-11-30",
+      "latest_price": 330.46,
+      "return_pct": 0,
+      "mae_pct": 0,
+      "mfe_pct": 0,
+      "status": "TRACKING",
+      "signal_event_date": "2026-11-30",
+      "first_detected_at": "2026-11-30T22:45:52.827Z"
     }
   ]
 }
