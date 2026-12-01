@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-11-30T22:45:45.191Z",
+  "computed_at": "2026-12-01T11:58:12.718Z",
   "market_date": "2026-11-30",
   "signals": [
     {
@@ -19,14 +19,14 @@
       "risk_reward_ratio": 2.000000000000001,
       "size_pct": 0.05,
       "authorized": true,
-      "opt_score": 73.3,
+      "opt_score": 72,
       "meta": {
         "insider_count": 3,
         "buy_count": 5,
         "total_value_usd": 53293152,
         "first_buy": "2026-11-09",
         "last_buy": "2026-11-25",
-        "stale_days": 5,
+        "stale_days": 6,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -93,14 +93,14 @@
       "risk_reward_ratio": 2,
       "size_pct": 0.05,
       "authorized": true,
-      "opt_score": 66.1,
+      "opt_score": 64.8,
       "meta": {
         "insider_count": 4,
         "buy_count": 5,
         "total_value_usd": 820479,
         "first_buy": "2026-11-16",
         "last_buy": "2026-11-25",
-        "stale_days": 5,
+        "stale_days": 6,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -160,7 +160,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 42.56050258546647,
+        "rsi14": 42.560502585341105,
         "volatility_20d": 0.7384221885490995
       }
     },
@@ -171,7 +171,7 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-09-30, demasiado antiguo (61 dias > 15)",
+      "reason": "Cluster de 2026-09-30, demasiado antiguo (62 dias > 15)",
       "plan": "Solo seguimiento",
       "last_close": 233.24,
       "entry_zone_low": 229.7414,
@@ -188,7 +188,7 @@
         "total_value_usd": 460716,
         "first_buy": "2026-09-30",
         "last_buy": "2026-09-30",
-        "stale_days": 61,
+        "stale_days": 62,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -346,7 +346,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 63.413099856759715,
+        "rsi14": 63.413099856760375,
         "volatility_20d": 0.2039108775530001
       }
     },
@@ -367,14 +367,14 @@
       "risk_reward_ratio": 2.0000000000000013,
       "size_pct": 0.07,
       "authorized": true,
-      "opt_score": 52.7,
+      "opt_score": 51.3,
       "meta": {
         "insider_count": 3,
         "buy_count": 3,
         "total_value_usd": 2008915,
         "first_buy": "2026-10-30",
         "last_buy": "2026-11-17",
-        "stale_days": 13,
+        "stale_days": 14,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -441,14 +441,14 @@
       "risk_reward_ratio": 2.0000000000000013,
       "size_pct": 0,
       "authorized": false,
-      "opt_score": 52.6,
+      "opt_score": 51.3,
       "meta": {
         "insider_count": 2,
         "buy_count": 3,
         "total_value_usd": 1833457,
         "first_buy": "2026-11-19",
         "last_buy": "2026-11-25",
-        "stale_days": 5,
+        "stale_days": 6,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -480,68 +480,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 38.937454587369835,
+        "rsi14": 38.9374546193024,
         "volatility_20d": 0.4684761145282024
-      }
-    },
-    {
-      "ticker": "WMB",
-      "name": "Williams Companies",
-      "sector": "Energy",
-      "strategy": "insider",
-      "family": "INSIDER_CLUSTER",
-      "action": "ESPERAR_LIMITE_CARTERA",
-      "reason": "2 insiders compraron 1,629,991 USD entre 2026-11-19 y 2026-11-24 | bloqueada por limite diario o de sector",
-      "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 67.66,
-      "entry_zone_low": 66.6451,
-      "entry_zone_high": 69.0132,
-      "invalid_below_price": 63.60039999999999,
-      "target_price": 75.7792,
-      "risk_reward_ratio": 2,
-      "size_pct": 0,
-      "authorized": false,
-      "opt_score": 50.3,
-      "meta": {
-        "insider_count": 2,
-        "buy_count": 3,
-        "total_value_usd": 1629991,
-        "first_buy": "2026-11-19",
-        "last_buy": "2026-11-24",
-        "stale_days": 6,
-        "bootstrap_signal": false,
-        "insiders": [
-          {
-            "name": "Turner Robb E",
-            "title": "Director",
-            "shares": 10000,
-            "value_usd": 646500,
-            "date": "2026-11-20",
-            "filing_date": "2026-11-23",
-            "filing_datetime": "2026-11-23T18:45:35.000Z",
-            "source": "sec_edgar",
-            "is_officer": false,
-            "is_director": true,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          },
-          {
-            "name": "Tyson Jesse J",
-            "title": "Director",
-            "shares": 72,
-            "value_usd": 4841,
-            "date": "2026-11-19",
-            "filing_date": "2026-11-20",
-            "filing_datetime": "2026-11-20T20:09:06.000Z",
-            "source": "sec_edgar",
-            "is_officer": false,
-            "is_director": true,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          }
-        ],
-        "rsi14": 47.968328330713014,
-        "volatility_20d": 0.4132078458927175
       }
     },
     {
@@ -551,7 +491,7 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-10-26, demasiado antiguo (35 dias > 15)",
+      "reason": "Cluster de 2026-10-26, demasiado antiguo (36 dias > 15)",
       "plan": "Solo seguimiento",
       "last_close": 238.35,
       "entry_zone_low": 234.77474999999998,
@@ -568,7 +508,7 @@
         "total_value_usd": 3200889,
         "first_buy": "2026-10-26",
         "last_buy": "2026-10-26",
-        "stale_days": 35,
+        "stale_days": 36,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -600,7 +540,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 51.11422191273542,
+        "rsi14": 51.114221912890045,
         "volatility_20d": 0.40749145626940086
       }
     },
@@ -611,7 +551,7 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-09-10, demasiado antiguo (81 dias > 15)",
+      "reason": "Cluster de 2026-09-10, demasiado antiguo (82 dias > 15)",
       "plan": "Solo seguimiento",
       "last_close": 65.84,
       "entry_zone_low": 64.8524,
@@ -628,7 +568,7 @@
         "total_value_usd": 15314016,
         "first_buy": "2026-09-04",
         "last_buy": "2026-09-10",
-        "stale_days": 81,
+        "stale_days": 82,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -671,7 +611,7 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-09-16, demasiado antiguo (75 dias > 15)",
+      "reason": "Cluster de 2026-09-16, demasiado antiguo (76 dias > 15)",
       "plan": "Solo seguimiento",
       "last_close": 60.82,
       "entry_zone_low": 59.9077,
@@ -688,7 +628,7 @@
         "total_value_usd": 1880110,
         "first_buy": "2026-09-11",
         "last_buy": "2026-09-16",
-        "stale_days": 75,
+        "stale_days": 76,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -739,13 +679,73 @@
       }
     },
     {
+      "ticker": "WMB",
+      "name": "Williams Companies",
+      "sector": "Energy",
+      "strategy": "insider",
+      "family": "INSIDER_CLUSTER",
+      "action": "ESPERAR_LIMITE_CARTERA",
+      "reason": "2 insiders compraron 1,629,991 USD entre 2026-11-19 y 2026-11-24 | bloqueada por limite diario o de sector",
+      "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
+      "last_close": 67.66,
+      "entry_zone_low": 66.6451,
+      "entry_zone_high": 69.0132,
+      "invalid_below_price": 63.60039999999999,
+      "target_price": 75.7792,
+      "risk_reward_ratio": 2,
+      "size_pct": 0,
+      "authorized": false,
+      "opt_score": 49,
+      "meta": {
+        "insider_count": 2,
+        "buy_count": 3,
+        "total_value_usd": 1629991,
+        "first_buy": "2026-11-19",
+        "last_buy": "2026-11-24",
+        "stale_days": 7,
+        "bootstrap_signal": false,
+        "insiders": [
+          {
+            "name": "Turner Robb E",
+            "title": "Director",
+            "shares": 10000,
+            "value_usd": 646500,
+            "date": "2026-11-20",
+            "filing_date": "2026-11-23",
+            "filing_datetime": "2026-11-23T18:45:35.000Z",
+            "source": "sec_edgar",
+            "is_officer": false,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          },
+          {
+            "name": "Tyson Jesse J",
+            "title": "Director",
+            "shares": 72,
+            "value_usd": 4841,
+            "date": "2026-11-19",
+            "filing_date": "2026-11-20",
+            "filing_datetime": "2026-11-20T20:09:06.000Z",
+            "source": "sec_edgar",
+            "is_officer": false,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          }
+        ],
+        "rsi14": 47.96832833028694,
+        "volatility_20d": 0.4132078458927175
+      }
+    },
+    {
       "ticker": "CAT",
       "name": "Caterpillar Inc.",
       "sector": "Industrials",
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-12, demasiado antiguo (18 dias > 15)",
+      "reason": "Cluster de 2026-11-12, demasiado antiguo (19 dias > 15)",
       "plan": "Solo seguimiento",
       "last_close": 572.28,
       "entry_zone_low": 563.6958,
@@ -762,7 +762,7 @@
         "total_value_usd": 829025,
         "first_buy": "2026-11-02",
         "last_buy": "2026-11-12",
-        "stale_days": 18,
+        "stale_days": 19,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -794,7 +794,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 42.37882837700438,
+        "rsi14": 42.378828377004496,
         "volatility_20d": 0.6036527565097071
       }
     },
@@ -805,7 +805,7 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-06, demasiado antiguo (24 dias > 15)",
+      "reason": "Cluster de 2026-11-06, demasiado antiguo (25 dias > 15)",
       "plan": "Solo seguimiento",
       "last_close": 96.48,
       "entry_zone_low": 95.03280000000001,
@@ -822,7 +822,7 @@
         "total_value_usd": 758960,
         "first_buy": "2026-11-03",
         "last_buy": "2026-11-06",
-        "stale_days": 24,
+        "stale_days": 25,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -865,7 +865,7 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-10-27, demasiado antiguo (34 dias > 15)",
+      "reason": "Cluster de 2026-10-27, demasiado antiguo (35 dias > 15)",
       "plan": "Solo seguimiento",
       "last_close": 14.9,
       "entry_zone_low": 14.6765,
@@ -882,7 +882,7 @@
         "total_value_usd": 453555,
         "first_buy": "2026-10-26",
         "last_buy": "2026-10-27",
-        "stale_days": 34,
+        "stale_days": 35,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -914,7 +914,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 42.30671152022015,
+        "rsi14": 42.30671151904436,
         "volatility_20d": 0.27436267136689413
       }
     }
@@ -923,7 +923,7 @@
   "diagnostics": {
     "universe_source": "wikipedia",
     "universe_count": 503,
-    "elapsed_ms": 96899,
+    "elapsed_ms": 67823,
     "cache_only": false,
     "bootstrap_signals": false,
     "companies_with_buys": 70,
@@ -931,8 +931,8 @@
     "signals_fresh": 3,
     "portfolio_entry_count": 3,
     "price_download_failed": 0,
-    "filings_seen": 6156,
-    "filings_fetched": 67,
+    "filings_seen": 6090,
+    "filings_fetched": 32,
     "missing_cik": 0,
     "scanned": 503,
     "reentry_blocked_count": 0,
