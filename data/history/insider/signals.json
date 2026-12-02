@@ -1,6 +1,6 @@
 {
-  "computed_at": "2026-12-01T11:58:12.718Z",
-  "market_date": "2026-11-30",
+  "computed_at": "2026-12-02T11:01:16.986Z",
+  "market_date": "2026-12-01",
   "signals": [
     {
       "ticker": "COHR",
@@ -11,22 +11,22 @@
       "action": "COMPRAR_LIMITADA",
       "reason": "3 insiders compraron 53,293,152 USD entre 2026-11-09 y 2026-11-25",
       "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 242.64,
-      "entry_zone_low": 239.00039999999998,
-      "entry_zone_high": 247.4928,
-      "invalid_below_price": 215.9496,
-      "target_price": 296.02079999999995,
-      "risk_reward_ratio": 2.000000000000001,
+      "last_close": 265.86,
+      "entry_zone_low": 261.8721,
+      "entry_zone_high": 271.1772,
+      "invalid_below_price": 236.61540000000002,
+      "target_price": 324.3492,
+      "risk_reward_ratio": 2.0000000000000004,
       "size_pct": 0.05,
       "authorized": true,
-      "opt_score": 72,
+      "opt_score": 70.7,
       "meta": {
         "insider_count": 3,
         "buy_count": 5,
         "total_value_usd": 53293152,
         "first_buy": "2026-11-09",
         "last_buy": "2026-11-25",
-        "stale_days": 6,
+        "stale_days": 7,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -72,8 +72,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 55.26765903764629,
-        "volatility_20d": 1.4748271567111242
+        "rsi14": 60.06475105199306,
+        "volatility_20d": 1.4857110646587004
       }
     },
     {
@@ -85,22 +85,22 @@
       "action": "COMPRAR_LIMITADA",
       "reason": "4 insiders compraron 820,479 USD entre 2026-11-16 y 2026-11-25",
       "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 330.46,
-      "entry_zone_low": 325.50309999999996,
-      "entry_zone_high": 337.06919999999997,
-      "invalid_below_price": 296.64214582398745,
-      "target_price": 398.09570835202504,
+      "last_close": 351.36,
+      "entry_zone_low": 346.0896,
+      "entry_zone_high": 358.3872,
+      "invalid_below_price": 313.5812919545147,
+      "target_price": 426.9174160909706,
       "risk_reward_ratio": 2,
       "size_pct": 0.05,
       "authorized": true,
-      "opt_score": 64.8,
+      "opt_score": 63.4,
       "meta": {
         "insider_count": 4,
         "buy_count": 5,
         "total_value_usd": 820479,
         "first_buy": "2026-11-16",
         "last_buy": "2026-11-25",
-        "stale_days": 6,
+        "stale_days": 7,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -160,8 +160,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 42.560502585341105,
-        "volatility_20d": 0.7384221885490995
+        "rsi14": 50.1708150946415,
+        "volatility_20d": 0.7758403683996917
       }
     },
     {
@@ -171,14 +171,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-09-30, demasiado antiguo (62 dias > 15)",
+      "reason": "Cluster de 2026-09-30, demasiado antiguo (63 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 233.24,
-      "entry_zone_low": 229.7414,
-      "entry_zone_high": 237.90480000000002,
-      "invalid_below_price": 219.2456,
-      "target_price": 261.22880000000004,
-      "risk_reward_ratio": 2,
+      "last_close": 232.45,
+      "entry_zone_low": 228.96325,
+      "entry_zone_high": 237.099,
+      "invalid_below_price": 218.503,
+      "target_price": 260.344,
+      "risk_reward_ratio": 2.0000000000000013,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 58.1,
@@ -188,7 +188,7 @@
         "total_value_usd": 460716,
         "first_buy": "2026-09-30",
         "last_buy": "2026-09-30",
-        "stale_days": 62,
+        "stale_days": 63,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -346,8 +346,68 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 63.413099856760375,
-        "volatility_20d": 0.2039108775530001
+        "rsi14": 61.737488827747036,
+        "volatility_20d": 0.1975160556178738
+      }
+    },
+    {
+      "ticker": "ACN",
+      "name": "Accenture",
+      "sector": "Information Technology",
+      "strategy": "insider",
+      "family": "INSIDER_CLUSTER",
+      "action": "SENAL_CADUCADA",
+      "reason": "Cluster de 2026-10-26, demasiado antiguo (37 dias > 15)",
+      "plan": "Solo seguimiento",
+      "last_close": 227.66,
+      "entry_zone_low": 224.24509999999998,
+      "entry_zone_high": 232.2132,
+      "invalid_below_price": 214.00039999999998,
+      "target_price": 254.97920000000002,
+      "risk_reward_ratio": 2,
+      "size_pct": 0,
+      "authorized": false,
+      "opt_score": 50,
+      "meta": {
+        "insider_count": 2,
+        "buy_count": 2,
+        "total_value_usd": 3200889,
+        "first_buy": "2026-10-26",
+        "last_buy": "2026-10-26",
+        "stale_days": 37,
+        "bootstrap_signal": false,
+        "insiders": [
+          {
+            "name": "Sweet Julie Spellman",
+            "title": "Chair and CEO",
+            "shares": 12200,
+            "value_usd": 3001041,
+            "date": "2026-10-26",
+            "filing_date": "2026-10-28",
+            "filing_datetime": "2026-10-28T10:45:40.000Z",
+            "source": "sec_edgar",
+            "is_officer": true,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          },
+          {
+            "name": "Price Paula A",
+            "title": "Director",
+            "shares": 800,
+            "value_usd": 199848,
+            "date": "2026-10-26",
+            "filing_date": "2026-10-28",
+            "filing_datetime": "2026-10-28T10:45:35.000Z",
+            "source": "sec_edgar",
+            "is_officer": false,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          }
+        ],
+        "rsi14": 44.43805164511573,
+        "volatility_20d": 0.42876821704650175
       }
     },
     {
@@ -359,22 +419,22 @@
       "action": "COMPRAR_LIMITADA",
       "reason": "3 insiders compraron 2,008,915 USD entre 2026-10-30 y 2026-11-17",
       "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 171.02,
-      "entry_zone_low": 168.4547,
-      "entry_zone_high": 174.4404,
-      "invalid_below_price": 160.7588,
-      "target_price": 191.54240000000004,
-      "risk_reward_ratio": 2.0000000000000013,
+      "last_close": 173.57,
+      "entry_zone_low": 170.96644999999998,
+      "entry_zone_high": 177.0414,
+      "invalid_below_price": 163.15579999999997,
+      "target_price": 194.3984,
+      "risk_reward_ratio": 1.9999999999999976,
       "size_pct": 0.07,
       "authorized": true,
-      "opt_score": 51.3,
+      "opt_score": 50,
       "meta": {
         "insider_count": 3,
         "buy_count": 3,
         "total_value_usd": 2008915,
         "first_buy": "2026-10-30",
         "last_buy": "2026-11-17",
-        "stale_days": 14,
+        "stale_days": 15,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -420,8 +480,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 49.18204098675574,
-        "volatility_20d": 0.3106045557854369
+        "rsi14": 52.47227288435705,
+        "volatility_20d": 0.3044857454472933
       }
     },
     {
@@ -433,22 +493,22 @@
       "action": "ESPERAR_LIMITE_CARTERA",
       "reason": "2 insiders compraron 1,833,457 USD entre 2026-11-19 y 2026-11-25 | bloqueada por limite diario o de sector",
       "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 89.43,
-      "entry_zone_low": 88.08855000000001,
-      "entry_zone_high": 91.21860000000001,
-      "invalid_below_price": 83.62378525591167,
-      "target_price": 101.04242948817668,
-      "risk_reward_ratio": 2.0000000000000013,
+      "last_close": 92.17,
+      "entry_zone_low": 90.78745,
+      "entry_zone_high": 94.0134,
+      "invalid_below_price": 86.09614626286742,
+      "target_price": 104.31770747426516,
+      "risk_reward_ratio": 1.9999999999999996,
       "size_pct": 0,
       "authorized": false,
-      "opt_score": 51.3,
+      "opt_score": 50,
       "meta": {
         "insider_count": 2,
         "buy_count": 3,
         "total_value_usd": 1833457,
         "first_buy": "2026-11-19",
         "last_buy": "2026-11-25",
-        "stale_days": 6,
+        "stale_days": 7,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -480,68 +540,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 38.9374546193024,
-        "volatility_20d": 0.4684761145282024
-      }
-    },
-    {
-      "ticker": "ACN",
-      "name": "Accenture",
-      "sector": "Information Technology",
-      "strategy": "insider",
-      "family": "INSIDER_CLUSTER",
-      "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-10-26, demasiado antiguo (36 dias > 15)",
-      "plan": "Solo seguimiento",
-      "last_close": 238.35,
-      "entry_zone_low": 234.77474999999998,
-      "entry_zone_high": 243.117,
-      "invalid_below_price": 224.04899999999998,
-      "target_price": 266.952,
-      "risk_reward_ratio": 1.9999999999999996,
-      "size_pct": 0,
-      "authorized": false,
-      "opt_score": 50,
-      "meta": {
-        "insider_count": 2,
-        "buy_count": 2,
-        "total_value_usd": 3200889,
-        "first_buy": "2026-10-26",
-        "last_buy": "2026-10-26",
-        "stale_days": 36,
-        "bootstrap_signal": false,
-        "insiders": [
-          {
-            "name": "Sweet Julie Spellman",
-            "title": "Chair and CEO",
-            "shares": 12200,
-            "value_usd": 3001041,
-            "date": "2026-10-26",
-            "filing_date": "2026-10-28",
-            "filing_datetime": "2026-10-28T10:45:40.000Z",
-            "source": "sec_edgar",
-            "is_officer": true,
-            "is_director": true,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          },
-          {
-            "name": "Price Paula A",
-            "title": "Director",
-            "shares": 800,
-            "value_usd": 199848,
-            "date": "2026-10-26",
-            "filing_date": "2026-10-28",
-            "filing_datetime": "2026-10-28T10:45:35.000Z",
-            "source": "sec_edgar",
-            "is_officer": false,
-            "is_director": true,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          }
-        ],
-        "rsi14": 51.114221912890045,
-        "volatility_20d": 0.40749145626940086
+        "rsi14": 44.25422396088659,
+        "volatility_20d": 0.4755019821545093
       }
     },
     {
@@ -551,14 +551,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-09-10, demasiado antiguo (82 dias > 15)",
+      "reason": "Cluster de 2026-09-10, demasiado antiguo (83 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 65.84,
-      "entry_zone_low": 64.8524,
-      "entry_zone_high": 67.1568,
-      "invalid_below_price": 61.8896,
-      "target_price": 73.74080000000001,
-      "risk_reward_ratio": 2.000000000000001,
+      "last_close": 65.96,
+      "entry_zone_low": 64.97059999999999,
+      "entry_zone_high": 67.27919999999999,
+      "invalid_below_price": 62.00239999999999,
+      "target_price": 73.8752,
+      "risk_reward_ratio": 1.9999999999999984,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -568,7 +568,7 @@
         "total_value_usd": 15314016,
         "first_buy": "2026-09-04",
         "last_buy": "2026-09-10",
-        "stale_days": 82,
+        "stale_days": 83,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -600,8 +600,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 43.893340229314035,
-        "volatility_20d": 0.3626964581911304
+        "rsi14": 44.37421201703475,
+        "volatility_20d": 0.35362789589156113
       }
     },
     {
@@ -611,14 +611,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-09-16, demasiado antiguo (76 dias > 15)",
+      "reason": "Cluster de 2026-09-16, demasiado antiguo (77 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 60.82,
-      "entry_zone_low": 59.9077,
-      "entry_zone_high": 62.0364,
-      "invalid_below_price": 57.1708,
-      "target_price": 68.11840000000001,
-      "risk_reward_ratio": 2.0000000000000018,
+      "last_close": 58.7,
+      "entry_zone_low": 57.819500000000005,
+      "entry_zone_high": 59.874,
+      "invalid_below_price": 55.178,
+      "target_price": 65.74400000000001,
+      "risk_reward_ratio": 1.9999999999999987,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 49.5,
@@ -628,7 +628,7 @@
         "total_value_usd": 1880110,
         "first_buy": "2026-09-11",
         "last_buy": "2026-09-16",
-        "stale_days": 76,
+        "stale_days": 77,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -674,8 +674,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 49.26116544804187,
-        "volatility_20d": 0.3385186878313103
+        "rsi14": 41.898893291790074,
+        "volatility_20d": 0.344499921170056
       }
     },
     {
@@ -687,22 +687,22 @@
       "action": "ESPERAR_LIMITE_CARTERA",
       "reason": "2 insiders compraron 1,629,991 USD entre 2026-11-19 y 2026-11-24 | bloqueada por limite diario o de sector",
       "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 67.66,
-      "entry_zone_low": 66.6451,
-      "entry_zone_high": 69.0132,
-      "invalid_below_price": 63.60039999999999,
-      "target_price": 75.7792,
-      "risk_reward_ratio": 2,
+      "last_close": 70.44,
+      "entry_zone_low": 69.3834,
+      "entry_zone_high": 71.8488,
+      "invalid_below_price": 66.2136,
+      "target_price": 78.89280000000001,
+      "risk_reward_ratio": 2.0000000000000027,
       "size_pct": 0,
       "authorized": false,
-      "opt_score": 49,
+      "opt_score": 47.7,
       "meta": {
         "insider_count": 2,
         "buy_count": 3,
         "total_value_usd": 1629991,
         "first_buy": "2026-11-19",
         "last_buy": "2026-11-24",
-        "stale_days": 7,
+        "stale_days": 8,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -734,8 +734,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 47.96832833028694,
-        "volatility_20d": 0.4132078458927175
+        "rsi14": 56.63906188377398,
+        "volatility_20d": 0.417421777562453
       }
     },
     {
@@ -745,14 +745,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-12, demasiado antiguo (19 dias > 15)",
+      "reason": "Cluster de 2026-11-12, demasiado antiguo (20 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 572.28,
-      "entry_zone_low": 563.6958,
-      "entry_zone_high": 583.7256,
-      "invalid_below_price": 524.4039659656437,
-      "target_price": 668.0320680687124,
-      "risk_reward_ratio": 1.9999999999999978,
+      "last_close": 590.01,
+      "entry_zone_low": 581.15985,
+      "entry_zone_high": 601.8102,
+      "invalid_below_price": 539.7928915011693,
+      "target_price": 690.4442169976613,
+      "risk_reward_ratio": 1.9999999999999987,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 32.8,
@@ -762,7 +762,7 @@
         "total_value_usd": 829025,
         "first_buy": "2026-11-02",
         "last_buy": "2026-11-12",
-        "stale_days": 19,
+        "stale_days": 20,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -794,8 +794,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 42.378828377004496,
-        "volatility_20d": 0.6036527565097071
+        "rsi14": 46.77639732048447,
+        "volatility_20d": 0.6141435845401114
       }
     },
     {
@@ -805,14 +805,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-06, demasiado antiguo (25 dias > 15)",
+      "reason": "Cluster de 2026-11-06, demasiado antiguo (26 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 96.48,
-      "entry_zone_low": 95.03280000000001,
-      "entry_zone_high": 98.40960000000001,
-      "invalid_below_price": 90.06628234418531,
-      "target_price": 109.30743531162939,
-      "risk_reward_ratio": 2.000000000000001,
+      "last_close": 95.79,
+      "entry_zone_low": 94.35315,
+      "entry_zone_high": 97.70580000000001,
+      "invalid_below_price": 90.04260000000001,
+      "target_price": 107.28480000000002,
+      "risk_reward_ratio": 2.000000000000002,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 32.1,
@@ -822,7 +822,7 @@
         "total_value_usd": 758960,
         "first_buy": "2026-11-03",
         "last_buy": "2026-11-06",
-        "stale_days": 25,
+        "stale_days": 26,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -854,8 +854,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 58.57929765436941,
-        "volatility_20d": 0.4796783665951452
+        "rsi14": 57.000389442061,
+        "volatility_20d": 0.4249743558786356
       }
     },
     {
@@ -865,14 +865,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-10-27, demasiado antiguo (35 dias > 15)",
+      "reason": "Cluster de 2026-10-27, demasiado antiguo (36 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 14.9,
-      "entry_zone_low": 14.6765,
-      "entry_zone_high": 15.198,
-      "invalid_below_price": 14.006,
-      "target_price": 16.688000000000002,
-      "risk_reward_ratio": 2.0000000000000018,
+      "last_close": 14.7,
+      "entry_zone_low": 14.4795,
+      "entry_zone_high": 14.994,
+      "invalid_below_price": 13.817999999999998,
+      "target_price": 16.464000000000002,
+      "risk_reward_ratio": 1.9999999999999984,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 27.9,
@@ -882,7 +882,7 @@
         "total_value_usd": 453555,
         "first_buy": "2026-10-26",
         "last_buy": "2026-10-27",
-        "stale_days": 35,
+        "stale_days": 36,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -914,8 +914,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 42.30671151904436,
-        "volatility_20d": 0.27436267136689413
+        "rsi14": 39.243354077823,
+        "volatility_20d": 0.26889508399101414
       }
     }
   ],
@@ -923,16 +923,16 @@
   "diagnostics": {
     "universe_source": "wikipedia",
     "universe_count": 503,
-    "elapsed_ms": 67823,
+    "elapsed_ms": 76475,
     "cache_only": false,
     "bootstrap_signals": false,
-    "companies_with_buys": 70,
+    "companies_with_buys": 68,
     "clusters_found": 12,
     "signals_fresh": 3,
     "portfolio_entry_count": 3,
     "price_download_failed": 0,
-    "filings_seen": 6090,
-    "filings_fetched": 32,
+    "filings_seen": 6013,
+    "filings_fetched": 81,
     "missing_cik": 0,
     "scanned": 503,
     "reentry_blocked_count": 0,
