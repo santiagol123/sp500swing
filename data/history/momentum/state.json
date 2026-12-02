@@ -1,9 +1,9 @@
 {
   "workspace": "momentum",
   "created_at": "2026-07-31T20:55:47.290Z",
-  "updated_at": "2026-12-01T04:10:35.097Z",
+  "updated_at": "2026-12-02T04:56:31.117Z",
   "initial_equity": 100000,
-  "cash": 85557.59411418193,
+  "cash": 91743.71411418193,
   "positions": [
     {
       "ticker": "WBD",
@@ -28,31 +28,6 @@
         "rsi14": 75.229396,
         "macd_hist": 0.064075,
         "macd_hist_slope": 0.178269
-      }
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq, Inc.",
-      "sector": "Financials",
-      "family": "LEADER_CONTINUATION",
-      "entry_date": "2026-10-28",
-      "entry_price": 105.55,
-      "qty": 55.580831,
-      "cost_basis": 5869.49,
-      "stop_price": 102.5946,
-      "target_price": 111.3552,
-      "last_price": 109.38,
-      "last_marked_date": "2026-11-30",
-      "unrealized_pnl": 209.94,
-      "unrealized_pct": 0.036286,
-      "max_loss_stop_applied": false,
-      "stop_loss_pct": null,
-      "signal_event_date": null,
-      "signal_meta": {
-        "rank_today": 16,
-        "rsi14": 74.600136,
-        "macd_hist": 1.402987,
-        "macd_hist_slope": 0.015626
       }
     }
   ],
@@ -1226,6 +1201,32 @@
         "macd_hist": 13.450506,
         "macd_hist_slope": 2.217634
       }
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "family": "LEADER_CONTINUATION",
+      "entry_date": "2026-10-28",
+      "entry_price": 105.55,
+      "exit_date": "2026-12-01",
+      "exit_price": 111.3552,
+      "exit_reason": "OBJETIVO",
+      "qty": 55.580831,
+      "cost_basis": 5869.49,
+      "proceeds": 6186.12,
+      "pnl": 316.63,
+      "pnl_pct": 0.053945,
+      "r_multiple": 1.964,
+      "hold_days": 34,
+      "stop_price": 102.5946,
+      "target_price": 111.3552,
+      "signal_meta": {
+        "rank_today": 16,
+        "rsi14": 74.600136,
+        "macd_hist": 1.402987,
+        "macd_hist_slope": 0.015626
+      }
     }
   ],
   "equity_curve": [
@@ -1708,9 +1709,15 @@
       "equity": 97555.86,
       "cash": 85557.59,
       "open_positions": 2
+    },
+    {
+      "date": "2026-12-01",
+      "equity": 97662.55,
+      "cash": 91743.71,
+      "open_positions": 1
     }
   ],
-  "tracked_days": 80,
-  "last_market_date": "2026-11-30",
+  "tracked_days": 81,
+  "last_market_date": "2026-12-01",
   "rejected_signal_observations": []
 }
