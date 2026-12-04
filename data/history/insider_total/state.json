@@ -1,7 +1,7 @@
 {
   "workspace": "insider_total",
   "created_at": "2026-08-10T00:00:00.000Z",
-  "updated_at": "2026-12-03T13:38:21.082Z",
+  "updated_at": "2026-12-04T08:41:25.046Z",
   "initial_equity": 100000,
   "cash": 99509.8768299904,
   "positions": [],
@@ -3151,10 +3151,16 @@
       "equity": 99509.88,
       "cash": 99509.88,
       "open_positions": 0
+    },
+    {
+      "date": "2026-12-03",
+      "equity": 99509.88,
+      "cash": 99509.88,
+      "open_positions": 0
     }
   ],
-  "tracked_days": 81,
-  "last_market_date": "2026-12-02",
+  "tracked_days": 82,
+  "last_market_date": "2026-12-03",
   "rejected_signal_observations": [
     {
       "key": "INTC:2026-08-14:ESPERAR_CONFIRMACION_TECNICA",
@@ -3892,14 +3898,31 @@
       "reason": "4 insiders compraron 820,479 USD entre 2026-11-16 y 2026-11-25 | fuentes: SEC EDGAR 5 | Flujo Dataroma semanal: compras 504,256 USD vs ventas 0 USD (sin ventas recientes); neto comprador 504,256 USD. Compras publicadas el 2026-11-30: 504,256 USD. | filtro S&P 500: volatilidad 20d 74% > 60%; rebote debil: RSI 42.6 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s 6.1%, 1m -15.8%, RSI 42.6); esperar confirmacion",
       "entry_date": "2026-11-30",
       "entry_price": 330.46,
-      "latest_date": "2026-12-02",
-      "latest_price": 352.11,
-      "return_pct": 0.065515,
+      "latest_date": "2026-12-03",
+      "latest_price": 356.01,
+      "return_pct": 0.077316,
       "mae_pct": 0.020638,
-      "mfe_pct": 0.077286,
+      "mfe_pct": 0.098318,
       "status": "TRACKING",
       "signal_event_date": "2026-11-30",
       "first_detected_at": "2026-11-30T22:45:52.827Z"
+    },
+    {
+      "key": "COO:2026-09-17:ESPERAR_CONFIRMACION_TECNICA",
+      "ticker": "COO",
+      "name": "Cooper Companies (The)",
+      "action": "ESPERAR_CONFIRMACION_TECNICA",
+      "reason": "Cluster de 2026-09-16, demasiado antiguo (79 dias > 15) | fuentes: SEC EDGAR 4 | filtro S&P 500: menos de 2 insiders y compra senior individual < 500,000 USD; importe publicado en 3 dias < 250,000 USD; sin CEO/CFO/officer/director claro; filing antiguo (78 dias); accion base SENAL_CADUCADA; rebote debil: RSI 40.0 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -7.2%, 1m -5.0%, RSI 40.0); esperar confirmacion",
+      "entry_date": "2026-12-03",
+      "entry_price": 57.78,
+      "latest_date": "2026-12-03",
+      "latest_price": 57.78,
+      "return_pct": 0,
+      "mae_pct": 0,
+      "mfe_pct": 0,
+      "status": "TRACKING",
+      "signal_event_date": "2026-09-17",
+      "first_detected_at": "2026-09-25T17:47:15.424Z"
     }
   ]
 }
