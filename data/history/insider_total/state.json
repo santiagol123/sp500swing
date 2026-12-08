@@ -1,7 +1,7 @@
 {
   "workspace": "insider_total",
   "created_at": "2026-08-10T00:00:00.000Z",
-  "updated_at": "2026-12-08T08:22:02.547Z",
+  "updated_at": "2026-12-08T20:41:05.538Z",
   "initial_equity": 100000,
   "cash": 99509.8768299904,
   "positions": [],
@@ -3169,10 +3169,16 @@
       "equity": 99509.88,
       "cash": 99509.88,
       "open_positions": 0
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 99509.88,
+      "cash": 99509.88,
+      "open_positions": 0
     }
   ],
-  "tracked_days": 84,
-  "last_market_date": "2026-12-07",
+  "tracked_days": 85,
+  "last_market_date": "2026-12-08",
   "rejected_signal_observations": [
     {
       "key": "INTC:2026-08-14:ESPERAR_CONFIRMACION_TECNICA",
@@ -3930,14 +3936,17 @@
       "reason": "Cluster de 2026-09-16, demasiado antiguo (79 dias > 15) | fuentes: SEC EDGAR 4 | filtro S&P 500: menos de 2 insiders y compra senior individual < 500,000 USD; importe publicado en 3 dias < 250,000 USD; sin CEO/CFO/officer/director claro; filing antiguo (78 dias); accion base SENAL_CADUCADA; rebote debil: RSI 40.0 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -7.2%, 1m -5.0%, RSI 40.0); esperar confirmacion",
       "entry_date": "2026-12-03",
       "entry_price": 57.78,
-      "latest_date": "2026-12-07",
-      "latest_price": 61.77,
-      "return_pct": 0.069055,
+      "latest_date": "2026-12-08",
+      "latest_price": 59.84,
+      "return_pct": 0.035652,
       "mae_pct": 0.014884,
       "mfe_pct": 0.07217,
-      "status": "TRACKING",
+      "status": "COMPLETE",
       "signal_event_date": "2026-09-17",
-      "first_detected_at": "2026-09-25T17:47:15.424Z"
+      "first_detected_at": "2026-09-25T17:47:15.424Z",
+      "exit_date": "2026-12-08",
+      "exit_price": 59.84,
+      "exit_reason": "SHADOW_TIME_EXIT"
     },
     {
       "key": "HSIC:2026-12-04:ESPERAR_CONFIRMACION_TECNICA",
