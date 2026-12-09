@@ -1,7 +1,7 @@
 {
   "workspace": "insider_sp500_nasdaq",
   "created_at": "2026-08-11T19:25:21.306Z",
-  "updated_at": "2026-12-08T20:41:14.899Z",
+  "updated_at": "2026-12-09T05:58:07.499Z",
   "initial_equity": 100000,
   "cash": 92547.67036760143,
   "positions": [
@@ -16,10 +16,10 @@
       "cost_basis": 6965.95,
       "stop_price": 395.9298,
       "target_price": 454.0643,
-      "last_price": 404.01,
+      "last_price": 408.88,
       "last_marked_date": "2026-12-08",
-      "unrealized_pnl": 0,
-      "unrealized_pct": 0,
+      "unrealized_pnl": 80.45,
+      "unrealized_pct": 0.012054,
       "max_loss_stop_applied": false,
       "stop_loss_pct": 0.02,
       "signal_event_date": "2026-12-07",
@@ -13226,7 +13226,7 @@
     },
     {
       "date": "2026-12-08",
-      "equity": 99510.14,
+      "equity": 99594.07,
       "cash": 92547.67,
       "open_positions": 1
     }
@@ -16971,6 +16971,57 @@
       "status": "TRACKING",
       "signal_event_date": "2026-12-01",
       "first_detected_at": "2026-12-02T11:01:35.726Z"
+    },
+    {
+      "key": "RIG:2026-12-08:ESPERAR_CONFIRMACION_TECNICA",
+      "ticker": "RIG",
+      "name": "Transocean Ltd (Switzerland)",
+      "action": "ESPERAR_CONFIRMACION_TECNICA",
+      "reason": "Flujo Dataroma semanal: compras 4,890,000 USD vs ventas 0 USD (sin ventas recientes); neto comprador 4,890,000 USD. Compras publicadas el 2026-12-08: 4,890,000 USD. | filtro S&P 500 + Nasdaq-100 + NYSE: menos de 2 insiders y compra senior individual < 500,000 USD; caida acelerada bajo SMA20/SMA50 (1s -9.2%, 1m -9.7%, RSI 38.0); esperar confirmacion",
+      "entry_date": "2026-12-08",
+      "entry_price": 4.73,
+      "latest_date": "2026-12-08",
+      "latest_price": 4.73,
+      "return_pct": 0,
+      "mae_pct": 0,
+      "mfe_pct": 0,
+      "status": "TRACKING",
+      "signal_event_date": "2026-12-08",
+      "first_detected_at": "2026-12-09T05:58:07.493Z"
+    },
+    {
+      "key": "LFT:2026-12-08:ESPERAR_CONFIRMACION_TECNICA",
+      "ticker": "LFT",
+      "name": "Lument Finance Trust Inc.",
+      "action": "ESPERAR_CONFIRMACION_TECNICA",
+      "reason": "3 insiders compraron 194,585 USD entre 2026-11-17 y 2026-12-07 | fuentes: Dataroma 17 | filtro S&P 500 + Nasdaq-100 + NYSE: menos de 2 insiders y compra senior individual < 500,000 USD; importe publicado en 3 dias < 250,000 USD; sin CEO/CFO/officer/director claro; importe total < 500,000 USD; volatilidad 20d 84% > 60%; rebote debil: RSI 32.6 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -14.2%, 1m -23.8%, RSI 32.6); esperar confirmacion",
+      "entry_date": "2026-12-08",
+      "entry_price": 3.14,
+      "latest_date": "2026-12-08",
+      "latest_price": 3.14,
+      "return_pct": 0,
+      "mae_pct": 0,
+      "mfe_pct": 0,
+      "status": "TRACKING",
+      "signal_event_date": "2026-12-08",
+      "first_detected_at": "2026-12-09T05:58:07.493Z"
+    },
+    {
+      "key": "BG:2026-11-30:ESPERAR_CONFIRMACION_TECNICA",
+      "ticker": "BG",
+      "name": "Bunge Global",
+      "action": "ESPERAR_CONFIRMACION_TECNICA",
+      "reason": "3 insiders compraron 2,294,907 USD entre 2026-11-19 y 2026-11-25 | fuentes: SEC EDGAR 3 + Dataroma 1 | filtro S&P 500 + Nasdaq-100 + NYSE: menos de 2 insiders y compra senior individual < 500,000 USD; importe publicado en 3 dias < 250,000 USD; sin CEO/CFO/officer/director claro; importe total < 500,000 USD; rebote debil: RSI 38.4 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -4.1%, 1m -10.2%, RSI 38.4); esperar confirmacion",
+      "entry_date": "2026-12-08",
+      "entry_price": 88.39,
+      "latest_date": "2026-12-08",
+      "latest_price": 88.39,
+      "return_pct": 0,
+      "mae_pct": 0,
+      "mfe_pct": 0,
+      "status": "TRACKING",
+      "signal_event_date": "2026-11-30",
+      "first_detected_at": "2026-11-30T22:46:03.986Z"
     }
   ]
 }
