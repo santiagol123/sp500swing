@@ -1,7 +1,81 @@
 {
-  "computed_at": "2026-12-11T04:32:34.200Z",
-  "market_date": "2026-12-10",
+  "computed_at": "2026-12-11T22:11:02.592Z",
+  "market_date": "2026-12-11",
   "signals": [
+    {
+      "ticker": "BG",
+      "name": "Bunge Global",
+      "sector": "Consumer Staples",
+      "strategy": "insider",
+      "family": "INSIDER_CLUSTER",
+      "action": "COMPRAR_LIMITADA",
+      "reason": "3 insiders compraron 1,983,074 USD entre 2026-11-19 y 2026-12-09",
+      "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
+      "last_close": 87.86,
+      "entry_zone_low": 86.5421,
+      "entry_zone_high": 89.6172,
+      "invalid_below_price": 82.12449178597689,
+      "target_price": 99.33101642804623,
+      "risk_reward_ratio": 1.9999999999999996,
+      "size_pct": 0.05,
+      "authorized": true,
+      "opt_score": 67.3,
+      "meta": {
+        "insider_count": 3,
+        "buy_count": 4,
+        "total_value_usd": 1983074,
+        "first_buy": "2026-11-19",
+        "last_buy": "2026-12-09",
+        "stale_days": 2,
+        "bootstrap_signal": false,
+        "insiders": [
+          {
+            "name": "Isman Adrian",
+            "title": "Director",
+            "shares": 1700,
+            "value_usd": 149617,
+            "date": "2026-12-09",
+            "filing_date": "2026-12-11",
+            "filing_datetime": "2026-12-11T21:05:59.000Z",
+            "source": "sec_edgar",
+            "is_officer": false,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          },
+          {
+            "name": "Mahoney Christopher",
+            "title": "Director",
+            "shares": 12500,
+            "value_usd": 1161650,
+            "date": "2026-11-19",
+            "filing_date": "2026-11-23",
+            "filing_datetime": "2026-11-23T16:50:48.000Z",
+            "source": "sec_edgar",
+            "is_officer": false,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          },
+          {
+            "name": "Zenuk Mark N",
+            "title": "Director",
+            "shares": 2500,
+            "value_usd": 229957,
+            "date": "2026-11-24",
+            "filing_date": "2026-11-25",
+            "filing_datetime": "2026-11-25T22:45:32.000Z",
+            "source": "sec_edgar",
+            "is_officer": false,
+            "is_director": true,
+            "is_ten_percent_owner": false,
+            "has_10b5_1_plan": false
+          }
+        ],
+        "rsi14": 39.204349801734786,
+        "volatility_20d": 0.4710405514001624
+      }
+    },
     {
       "ticker": "COHR",
       "name": "Coherent Corp.",
@@ -11,12 +85,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-25, demasiado antiguo (16 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 239.19,
-      "entry_zone_low": 235.60215,
-      "entry_zone_high": 243.9738,
-      "invalid_below_price": 212.8791,
-      "target_price": 291.8118,
-      "risk_reward_ratio": 1.9999999999999996,
+      "last_close": 255.83,
+      "entry_zone_low": 251.99255000000002,
+      "entry_zone_high": 260.9466,
+      "invalid_below_price": 227.6887,
+      "target_price": 312.1126,
+      "risk_reward_ratio": 1.9999999999999998,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 60,
@@ -72,8 +146,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 51.75555308206754,
-        "volatility_20d": 1.1982761015235146
+        "rsi14": 56.11207891801142,
+        "volatility_20d": 1.2192774488597673
       }
     },
     {
@@ -85,12 +159,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-09-30, demasiado antiguo (72 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 226.16,
-      "entry_zone_low": 222.7676,
-      "entry_zone_high": 230.6832,
-      "invalid_below_price": 212.5904,
-      "target_price": 253.2992,
-      "risk_reward_ratio": 2.0000000000000004,
+      "last_close": 227.78,
+      "entry_zone_low": 224.3633,
+      "entry_zone_high": 232.3356,
+      "invalid_below_price": 214.11319999999998,
+      "target_price": 255.11360000000002,
+      "risk_reward_ratio": 1.9999999999999984,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 58.1,
@@ -258,8 +332,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 51.09338958797209,
-        "volatility_20d": 0.16429669364343905
+        "rsi14": 54.14578672588067,
+        "volatility_20d": 0.16638537685099783
       }
     },
     {
@@ -271,12 +345,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-25, demasiado antiguo (16 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 319.93,
-      "entry_zone_low": 315.13105,
-      "entry_zone_high": 326.3286,
-      "invalid_below_price": 293.9294660678841,
-      "target_price": 371.9310678642318,
-      "risk_reward_ratio": 2,
+      "last_close": 320.37,
+      "entry_zone_low": 315.56445,
+      "entry_zone_high": 326.7774,
+      "invalid_below_price": 294.31245561290916,
+      "target_price": 372.4850887741817,
+      "risk_reward_ratio": 2.000000000000001,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 52.8,
@@ -346,8 +420,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 40.57485683149953,
-        "volatility_20d": 0.5864147561194496
+        "rsi14": 40.77125115749543,
+        "volatility_20d": 0.5868934120939945
       }
     },
     {
@@ -359,12 +433,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-10-26, demasiado antiguo (46 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 240.05,
-      "entry_zone_low": 236.44925,
-      "entry_zone_high": 244.85100000000003,
-      "invalid_below_price": 223.1937186964347,
-      "target_price": 273.76256260713063,
-      "risk_reward_ratio": 1.999999999999999,
+      "last_close": 238.93,
+      "entry_zone_low": 235.34605,
+      "entry_zone_high": 243.70860000000002,
+      "invalid_below_price": 222.21831283020666,
+      "target_price": 272.3533743395867,
+      "risk_reward_ratio": 2.000000000000001,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -406,8 +480,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 49.863818390697546,
-        "volatility_20d": 0.5066845357056081
+        "rsi14": 49.20736872334498,
+        "volatility_20d": 0.5046929101286655
       }
     },
     {
@@ -419,12 +493,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-17, demasiado antiguo (24 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 158.04,
-      "entry_zone_low": 155.6694,
-      "entry_zone_high": 161.2008,
-      "invalid_below_price": 148.55759999999998,
-      "target_price": 177.00480000000002,
-      "risk_reward_ratio": 1.9999999999999991,
+      "last_close": 159.87,
+      "entry_zone_low": 157.47195,
+      "entry_zone_high": 163.06740000000002,
+      "invalid_below_price": 150.27779999999998,
+      "target_price": 179.05440000000002,
+      "risk_reward_ratio": 1.9999999999999978,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -480,8 +554,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 33.88754718404395,
-        "volatility_20d": 0.31098350835148797
+        "rsi14": 37.17465081125408,
+        "volatility_20d": 0.31254379254070686
       }
     },
     {
@@ -493,12 +567,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-09-16, demasiado antiguo (86 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 60.52,
-      "entry_zone_low": 59.6122,
-      "entry_zone_high": 61.7304,
-      "invalid_below_price": 56.888799999999996,
-      "target_price": 67.78240000000001,
-      "risk_reward_ratio": 1.9999999999999982,
+      "last_close": 60.74,
+      "entry_zone_low": 59.828900000000004,
+      "entry_zone_high": 61.954800000000006,
+      "invalid_below_price": 57.0956,
+      "target_price": 68.0288,
+      "risk_reward_ratio": 1.9999999999999993,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 49.5,
@@ -554,8 +628,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 49.634776303378395,
-        "volatility_20d": 0.36304105698711403
+        "rsi14": 50.34784993470922,
+        "volatility_20d": 0.3614950642147247
       }
     },
     {
@@ -567,12 +641,12 @@
       "action": "COMPRAR_LIMITADA",
       "reason": "2 insiders compraron 508,745 USD entre 2026-11-11 y 2026-12-09",
       "plan": "Entrada limitada dentro de zona; tesis de semanas, no de dias",
-      "last_close": 19.93,
-      "entry_zone_low": 19.63105,
-      "entry_zone_high": 20.3286,
-      "invalid_below_price": 18.734199999999998,
-      "target_price": 22.3216,
-      "risk_reward_ratio": 1.9999999999999984,
+      "last_close": 20.29,
+      "entry_zone_low": 19.98565,
+      "entry_zone_high": 20.6958,
+      "invalid_below_price": 19.072599999999998,
+      "target_price": 22.724800000000002,
+      "risk_reward_ratio": 1.9999999999999996,
       "size_pct": 0.1,
       "authorized": true,
       "opt_score": 46.2,
@@ -614,68 +688,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 46.62340933091622,
-        "volatility_20d": 0.2721726494847073
-      }
-    },
-    {
-      "ticker": "BG",
-      "name": "Bunge Global",
-      "sector": "Consumer Staples",
-      "strategy": "insider",
-      "family": "INSIDER_CLUSTER",
-      "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-25, demasiado antiguo (16 dias > 15)",
-      "plan": "Solo seguimiento",
-      "last_close": 90.21,
-      "entry_zone_low": 88.85685,
-      "entry_zone_high": 92.01419999999999,
-      "invalid_below_price": 84.39825340624607,
-      "target_price": 101.83349318750784,
-      "risk_reward_ratio": 1.9999999999999996,
-      "size_pct": 0,
-      "authorized": false,
-      "opt_score": 39.3,
-      "meta": {
-        "insider_count": 2,
-        "buy_count": 3,
-        "total_value_usd": 1833457,
-        "first_buy": "2026-11-19",
-        "last_buy": "2026-11-25",
-        "stale_days": 16,
-        "bootstrap_signal": false,
-        "insiders": [
-          {
-            "name": "Mahoney Christopher",
-            "title": "Director",
-            "shares": 12500,
-            "value_usd": 1161650,
-            "date": "2026-11-19",
-            "filing_date": "2026-11-23",
-            "filing_datetime": "2026-11-23T16:50:48.000Z",
-            "source": "sec_edgar",
-            "is_officer": false,
-            "is_director": true,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          },
-          {
-            "name": "Zenuk Mark N",
-            "title": "Director",
-            "shares": 2500,
-            "value_usd": 229957,
-            "date": "2026-11-24",
-            "filing_date": "2026-11-25",
-            "filing_datetime": "2026-11-25T22:45:32.000Z",
-            "source": "sec_edgar",
-            "is_officer": false,
-            "is_director": true,
-            "is_ten_percent_owner": false,
-            "has_10b5_1_plan": false
-          }
-        ],
-        "rsi14": 43.19263038798279,
-        "volatility_20d": 0.4648679194001755
+        "rsi14": 50.82093973974282,
+        "volatility_20d": 0.27857397645977816
       }
     },
     {
@@ -687,12 +701,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-24, demasiado antiguo (17 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 71.18,
-      "entry_zone_low": 70.1123,
-      "entry_zone_high": 72.60360000000001,
-      "invalid_below_price": 66.9092,
-      "target_price": 79.72160000000001,
-      "risk_reward_ratio": 1.9999999999999982,
+      "last_close": 68.64,
+      "entry_zone_low": 67.6104,
+      "entry_zone_high": 70.0128,
+      "invalid_below_price": 64.52159999999999,
+      "target_price": 76.8768,
+      "risk_reward_ratio": 1.9999999999999978,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 38.3,
@@ -734,8 +748,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 53.350275813008615,
-        "volatility_20d": 0.2852107603300866
+        "rsi14": 45.67474656736588,
+        "volatility_20d": 0.31347475061658775
       }
     },
     {
@@ -747,12 +761,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-12, demasiado antiguo (29 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 530.2,
-      "entry_zone_low": 522.2470000000001,
-      "entry_zone_high": 540.8040000000001,
-      "invalid_below_price": 489.97554399753295,
-      "target_price": 610.6489120049342,
-      "risk_reward_ratio": 2.000000000000001,
+      "last_close": 530,
+      "entry_zone_low": 522.05,
+      "entry_zone_high": 540.6,
+      "invalid_below_price": 489.8917394625359,
+      "target_price": 610.2165210749282,
+      "risk_reward_ratio": 1.999999999999999,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 32.8,
@@ -794,8 +808,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 35.96059804956218,
-        "volatility_20d": 0.5474293090363191
+        "rsi14": 35.92674826202301,
+        "volatility_20d": 0.5460539428894464
       }
     },
     {
@@ -807,12 +821,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-06, demasiado antiguo (35 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 89.52,
-      "entry_zone_low": 88.1772,
-      "entry_zone_high": 91.3104,
-      "invalid_below_price": 84.10570971332179,
-      "target_price": 100.3485805733564,
-      "risk_reward_ratio": 1.9999999999999987,
+      "last_close": 90.43,
+      "entry_zone_low": 89.07355000000001,
+      "entry_zone_high": 92.2386,
+      "invalid_below_price": 85.0042,
+      "target_price": 101.28160000000001,
+      "risk_reward_ratio": 1.9999999999999984,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 32.1,
@@ -854,8 +868,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 43.84442100946069,
-        "volatility_20d": 0.4364143804674365
+        "rsi14": 45.59246236477463,
+        "volatility_20d": 0.43127294398327737
       }
     },
     {
@@ -867,12 +881,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-10-27, demasiado antiguo (45 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 13.54,
-      "entry_zone_low": 13.336899999999998,
-      "entry_zone_high": 13.810799999999999,
-      "invalid_below_price": 12.727599999999999,
-      "target_price": 15.1648,
-      "risk_reward_ratio": 2.0000000000000013,
+      "last_close": 12.64,
+      "entry_zone_low": 12.4504,
+      "entry_zone_high": 12.892800000000001,
+      "invalid_below_price": 11.8816,
+      "target_price": 14.156800000000002,
+      "risk_reward_ratio": 2.0000000000000018,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 27.9,
@@ -914,8 +928,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 24.54955403091391,
-        "volatility_20d": 0.24575820792255573
+        "rsi14": 17.935481112215,
+        "volatility_20d": 0.3222127090596245
       }
     }
   ],
@@ -923,16 +937,16 @@
   "diagnostics": {
     "universe_source": "wikipedia",
     "universe_count": 503,
-    "elapsed_ms": 76422,
+    "elapsed_ms": 73899,
     "cache_only": false,
     "bootstrap_signals": false,
-    "companies_with_buys": 65,
+    "companies_with_buys": 67,
     "clusters_found": 12,
-    "signals_fresh": 1,
-    "portfolio_entry_count": 1,
+    "signals_fresh": 2,
+    "portfolio_entry_count": 2,
     "price_download_failed": 0,
-    "filings_seen": 6427,
-    "filings_fetched": 99,
+    "filings_seen": 6494,
+    "filings_fetched": 67,
     "missing_cik": 0,
     "scanned": 503,
     "reentry_blocked_count": 0,
