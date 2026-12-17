@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-17T00:24:23.214Z",
+  "computed_at": "2026-12-17T06:22:09.099Z",
   "market_date": "2026-12-16",
   "signals": [
     {
@@ -72,7 +72,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 36.83625685511141,
+        "rsi14": 36.83625683271412,
         "volatility_20d": 0.4520069365741494
       }
     },
@@ -332,7 +332,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 38.67169057778309,
+        "rsi14": 38.671690502683965,
         "volatility_20d": 0.18839119840704333
       }
     },
@@ -420,7 +420,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 40.801408727168486,
+        "rsi14": 40.80140872901258,
         "volatility_20d": 0.5885788699963677
       }
     },
@@ -614,7 +614,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 47.94196070236656,
+        "rsi14": 47.9419606989373,
         "volatility_20d": 0.30765556284244483
       }
     },
@@ -674,7 +674,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 40.297215465207636,
+        "rsi14": 40.297215558156566,
         "volatility_20d": 0.2738544833510237
       }
     },
@@ -734,7 +734,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 41.311515242152126,
+        "rsi14": 41.311515242932195,
         "volatility_20d": 0.5355585799535503
       }
     },
@@ -794,7 +794,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 36.85124685259047,
+        "rsi14": 36.85124685262231,
         "volatility_20d": 0.45720216759943316
       }
     },
@@ -854,7 +854,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 26.391135018793207,
+        "rsi14": 26.391135019144897,
         "volatility_20d": 0.337335425593308
       }
     }
@@ -863,7 +863,7 @@
   "diagnostics": {
     "universe_source": "wikipedia",
     "universe_count": 503,
-    "elapsed_ms": 78883,
+    "elapsed_ms": 67636,
     "cache_only": false,
     "bootstrap_signals": false,
     "companies_with_buys": 63,
@@ -871,8 +871,8 @@
     "signals_fresh": 2,
     "portfolio_entry_count": 2,
     "price_download_failed": 0,
-    "filings_seen": 6450,
-    "filings_fetched": 112,
+    "filings_seen": 6481,
+    "filings_fetched": 31,
     "missing_cik": 0,
     "scanned": 503,
     "reentry_blocked_count": 0,
