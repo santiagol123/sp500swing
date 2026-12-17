@@ -1,7 +1,7 @@
 {
   "workspace": "insider_total",
   "created_at": "2026-08-10T00:00:00.000Z",
-  "updated_at": "2026-12-17T13:36:35.788Z",
+  "updated_at": "2026-12-17T19:10:26.363Z",
   "initial_equity": 100000,
   "cash": 99509.8768299904,
   "positions": [],
@@ -3211,10 +3211,16 @@
       "equity": 99509.88,
       "cash": 99509.88,
       "open_positions": 0
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 99509.88,
+      "cash": 99509.88,
+      "open_positions": 0
     }
   ],
-  "tracked_days": 91,
-  "last_market_date": "2026-12-16",
+  "tracked_days": 92,
+  "last_market_date": "2026-12-17",
   "rejected_signal_observations": [
     {
       "key": "INTC:2026-08-14:ESPERAR_CONFIRMACION_TECNICA",
@@ -4126,14 +4132,17 @@
       "reason": "2 insiders compraron 508,745 USD entre 2026-11-11 y 2026-12-09 | fuentes: SEC EDGAR 2 | filtro S&P 500: menos de 2 insiders y compra senior individual < 500,000 USD; importe publicado en 3 dias < 250,000 USD; sin CEO/CFO/officer/director claro; rebote debil: RSI 40.9 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -6.2%, 1m -5.5%, RSI 40.9); esperar confirmacion",
       "entry_date": "2026-12-16",
       "entry_price": 19.35,
-      "latest_date": "2026-12-16",
-      "latest_price": 19.35,
-      "return_pct": 0,
-      "mae_pct": 0,
-      "mfe_pct": 0,
-      "status": "TRACKING",
+      "latest_date": "2026-12-17",
+      "latest_price": 19.045,
+      "return_pct": -0.02,
+      "mae_pct": -0.028424,
+      "mfe_pct": -0.008269,
+      "status": "COMPLETE",
       "signal_event_date": "2026-12-10",
-      "first_detected_at": "2026-12-11T04:32:42.273Z"
+      "first_detected_at": "2026-12-11T04:32:42.273Z",
+      "exit_date": "2026-12-17",
+      "exit_price": 18.963,
+      "exit_reason": "SHADOW_STOP"
     },
     {
       "key": "APA:2026-12-16:ESPERAR_CONFIRMACION_TECNICA",
@@ -4177,11 +4186,11 @@
       "reason": "4 insiders compraron 2,514,724 USD entre 2026-11-19 y 2026-12-14 | fuentes: SEC EDGAR 5 + Dataroma 1 | filtro S&P 500: menos de 2 insiders y compra senior individual < 500,000 USD; importe publicado en 3 dias < 250,000 USD; sin CEO/CFO/officer/director claro; rebote debil: RSI 36.8 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -2.0%, 1m -12.2%, RSI 36.8); esperar confirmacion",
       "entry_date": "2026-12-16",
       "entry_price": 86.35,
-      "latest_date": "2026-12-16",
-      "latest_price": 86.35,
-      "return_pct": 0,
-      "mae_pct": 0,
-      "mfe_pct": 0,
+      "latest_date": "2026-12-17",
+      "latest_price": 87.9,
+      "return_pct": 0.01795,
+      "mae_pct": 0.003822,
+      "mfe_pct": 0.021888,
       "status": "TRACKING",
       "signal_event_date": "2026-12-16",
       "first_detected_at": "2026-12-17T00:24:31.266Z"
