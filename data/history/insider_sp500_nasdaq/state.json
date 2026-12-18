@@ -1,7 +1,7 @@
 {
   "workspace": "insider_sp500_nasdaq",
   "created_at": "2026-08-11T19:25:21.306Z",
-  "updated_at": "2026-12-17T22:57:11.403Z",
+  "updated_at": "2026-12-18T02:33:02.289Z",
   "initial_equity": 100000,
   "cash": 99349.64674186932,
   "positions": [],
@@ -17778,7 +17778,7 @@
       "latest_price": 40.91,
       "return_pct": 0.081989,
       "mae_pct": 0.001851,
-      "mfe_pct": 0.118487,
+      "mfe_pct": 0.081989,
       "status": "TRACKING",
       "signal_event_date": "2026-12-15",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17795,7 +17795,7 @@
       "latest_price": 51.21,
       "return_pct": 0.086339,
       "mae_pct": 0.015274,
-      "mfe_pct": 0.097582,
+      "mfe_pct": 0.086339,
       "status": "TRACKING",
       "signal_event_date": "2026-12-15",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17829,7 +17829,7 @@
       "latest_price": 42.66,
       "return_pct": 0.017895,
       "mae_pct": -0.008828,
-      "mfe_pct": 0.029349,
+      "mfe_pct": 0.018611,
       "status": "TRACKING",
       "signal_event_date": "2026-12-15",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17846,7 +17846,7 @@
       "latest_price": 4.79,
       "return_pct": 0.004193,
       "mae_pct": -0.003354,
-      "mfe_pct": 0.030398,
+      "mfe_pct": 0.023061,
       "status": "TRACKING",
       "signal_event_date": "2026-12-14",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17883,7 +17883,7 @@
       "latest_price": 15.96,
       "return_pct": 0.005038,
       "mae_pct": -0.015428,
-      "mfe_pct": 0.026448,
+      "mfe_pct": 0.006927,
       "status": "TRACKING",
       "signal_event_date": "2026-12-15",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17900,7 +17900,7 @@
       "latest_price": 3.49,
       "return_pct": 0.083851,
       "mae_pct": -0.018634,
-      "mfe_pct": 0.086957,
+      "mfe_pct": 0.083851,
       "status": "TRACKING",
       "signal_event_date": "2026-12-14",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17953,7 +17953,7 @@
       "latest_date": "2026-12-17",
       "latest_price": 415.44,
       "return_pct": 0.042379,
-      "mae_pct": -0.015594,
+      "mae_pct": -0.015581,
       "mfe_pct": 0.043909,
       "status": "TRACKING",
       "signal_event_date": "2026-12-15",
@@ -17970,8 +17970,8 @@
       "latest_date": "2026-12-17",
       "latest_price": 42.66,
       "return_pct": 0.022776,
-      "mae_pct": 0.014984,
-      "mfe_pct": 0.034284,
+      "mae_pct": 0.022776,
+      "mfe_pct": 0.022776,
       "status": "TRACKING",
       "signal_event_date": "2026-12-16",
       "first_detected_at": "2026-12-16T17:27:28.782Z"
@@ -17987,8 +17987,8 @@
       "latest_date": "2026-12-17",
       "latest_price": 10.94,
       "return_pct": 0.034515,
-      "mae_pct": 0.003782,
-      "mfe_pct": 0.049173,
+      "mae_pct": 0.004255,
+      "mfe_pct": 0.049645,
       "status": "TRACKING",
       "signal_event_date": "2026-12-16",
       "first_detected_at": "2026-12-16T17:27:28.782Z"
@@ -18024,8 +18024,8 @@
       "latest_date": "2026-12-17",
       "latest_price": 51.21,
       "return_pct": 0.031628,
-      "mae_pct": 0.015028,
-      "mfe_pct": 0.042305,
+      "mae_pct": 0.031628,
+      "mfe_pct": 0.031628,
       "status": "TRACKING",
       "signal_event_date": "2026-12-16",
       "first_detected_at": "2026-12-17T00:24:49.193Z"
@@ -18041,7 +18041,7 @@
       "latest_date": "2026-12-17",
       "latest_price": 44.35,
       "return_pct": 0.042303,
-      "mae_pct": 0.013279,
+      "mae_pct": 0.00611,
       "mfe_pct": 0.053819,
       "status": "TRACKING",
       "signal_event_date": "2026-12-16",
@@ -18093,7 +18093,7 @@
       "latest_price": 23.87,
       "return_pct": 0.040087,
       "mae_pct": 0.029194,
-      "mfe_pct": 0.071678,
+      "mfe_pct": 0.071895,
       "status": "TRACKING",
       "signal_event_date": "2026-12-16",
       "first_detected_at": "2026-12-17T00:24:49.193Z"
@@ -18127,7 +18127,7 @@
       "latest_price": 87.87,
       "return_pct": 0.017603,
       "mae_pct": 0.003822,
-      "mfe_pct": 0.021888,
+      "mfe_pct": 0.022583,
       "status": "TRACKING",
       "signal_event_date": "2026-12-16",
       "first_detected_at": "2026-12-17T00:24:49.193Z"
@@ -18143,7 +18143,7 @@
       "latest_date": "2026-12-17",
       "latest_price": 44.09,
       "return_pct": 0.080902,
-      "mae_pct": 0.026967,
+      "mae_pct": 0.023535,
       "mfe_pct": 0.090709,
       "status": "TRACKING",
       "signal_event_date": "2026-12-16",
@@ -18216,6 +18216,40 @@
       "status": "TRACKING",
       "signal_event_date": "2026-12-17",
       "first_detected_at": "2026-12-17T22:57:11.397Z"
+    },
+    {
+      "key": "CRK:2026-12-17:ESPERAR_CONFIRMACION_TECNICA",
+      "ticker": "CRK",
+      "name": "Comstock Resources Inc.",
+      "action": "ESPERAR_CONFIRMACION_TECNICA",
+      "reason": "Flujo Dataroma semanal: compras 8,281,555 USD vs ventas 0 USD (sin ventas recientes); neto comprador 8,281,555 USD. Compras publicadas el 2026-12-17: 8,281,555 USD. | filtro S&P 500 + Nasdaq-100 + NYSE: menos de 2 insiders y compra senior individual < 500,000 USD; sin CEO/CFO/officer/director claro; volatilidad 20d 66% > 60%; rebote debil: RSI 29.1 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -11.0%, 1m -30.0%, RSI 29.1); esperar confirmacion",
+      "entry_date": "2026-12-17",
+      "entry_price": 10.08,
+      "latest_date": "2026-12-17",
+      "latest_price": 10.08,
+      "return_pct": 0,
+      "mae_pct": 0,
+      "mfe_pct": 0,
+      "status": "TRACKING",
+      "signal_event_date": "2026-12-17",
+      "first_detected_at": "2026-12-18T02:33:02.280Z"
+    },
+    {
+      "key": "FSCO:2026-12-17:ESPERAR_CONFIRMACION_TECNICA",
+      "ticker": "FSCO",
+      "name": "FS Credit Opportunities Corp.",
+      "action": "ESPERAR_CONFIRMACION_TECNICA",
+      "reason": "Flujo Dataroma semanal: compras 638,389 USD vs ventas 0 USD (sin ventas recientes); neto comprador 638,389 USD. Compras publicadas el 2026-12-17: 638,389 USD. | filtro S&P 500 + Nasdaq-100 + NYSE: menos de 2 insiders y compra senior individual < 500,000 USD; sin CEO/CFO/officer/director claro; rebote debil: RSI 29.0 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -8.5%, 1m -8.5%, RSI 29.0); esperar confirmacion",
+      "entry_date": "2026-12-17",
+      "entry_price": 4.55,
+      "latest_date": "2026-12-17",
+      "latest_price": 4.55,
+      "return_pct": 0,
+      "mae_pct": 0,
+      "mfe_pct": 0,
+      "status": "TRACKING",
+      "signal_event_date": "2026-12-17",
+      "first_detected_at": "2026-12-18T02:33:02.280Z"
     }
   ]
 }
