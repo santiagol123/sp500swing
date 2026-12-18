@@ -1,7 +1,7 @@
 {
   "workspace": "insider_sp500_nasdaq",
   "created_at": "2026-08-11T19:25:21.306Z",
-  "updated_at": "2026-12-18T02:33:02.289Z",
+  "updated_at": "2026-12-18T09:54:22.667Z",
   "initial_equity": 100000,
   "cash": 99349.64674186932,
   "positions": [],
@@ -17778,7 +17778,7 @@
       "latest_price": 40.91,
       "return_pct": 0.081989,
       "mae_pct": 0.001851,
-      "mfe_pct": 0.081989,
+      "mfe_pct": 0.118487,
       "status": "TRACKING",
       "signal_event_date": "2026-12-15",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17795,7 +17795,7 @@
       "latest_price": 51.21,
       "return_pct": 0.086339,
       "mae_pct": 0.015274,
-      "mfe_pct": 0.086339,
+      "mfe_pct": 0.097582,
       "status": "TRACKING",
       "signal_event_date": "2026-12-15",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17829,7 +17829,7 @@
       "latest_price": 42.66,
       "return_pct": 0.017895,
       "mae_pct": -0.008828,
-      "mfe_pct": 0.018611,
+      "mfe_pct": 0.029349,
       "status": "TRACKING",
       "signal_event_date": "2026-12-15",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17846,7 +17846,7 @@
       "latest_price": 4.79,
       "return_pct": 0.004193,
       "mae_pct": -0.003354,
-      "mfe_pct": 0.023061,
+      "mfe_pct": 0.031447,
       "status": "TRACKING",
       "signal_event_date": "2026-12-14",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17883,7 +17883,7 @@
       "latest_price": 15.96,
       "return_pct": 0.005038,
       "mae_pct": -0.015428,
-      "mfe_pct": 0.006927,
+      "mfe_pct": 0.026448,
       "status": "TRACKING",
       "signal_event_date": "2026-12-15",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17900,7 +17900,7 @@
       "latest_price": 3.49,
       "return_pct": 0.083851,
       "mae_pct": -0.018634,
-      "mfe_pct": 0.083851,
+      "mfe_pct": 0.090062,
       "status": "TRACKING",
       "signal_event_date": "2026-12-14",
       "first_detected_at": "2026-12-16T06:02:14.199Z"
@@ -17970,8 +17970,8 @@
       "latest_date": "2026-12-17",
       "latest_price": 42.66,
       "return_pct": 0.022776,
-      "mae_pct": 0.022776,
-      "mfe_pct": 0.022776,
+      "mae_pct": 0.014865,
+      "mfe_pct": 0.034284,
       "status": "TRACKING",
       "signal_event_date": "2026-12-16",
       "first_detected_at": "2026-12-16T17:27:28.782Z"
@@ -18024,8 +18024,8 @@
       "latest_date": "2026-12-17",
       "latest_price": 51.21,
       "return_pct": 0.031628,
-      "mae_pct": 0.031628,
-      "mfe_pct": 0.031628,
+      "mae_pct": 0.015028,
+      "mfe_pct": 0.042305,
       "status": "TRACKING",
       "signal_event_date": "2026-12-16",
       "first_detected_at": "2026-12-17T00:24:49.193Z"
