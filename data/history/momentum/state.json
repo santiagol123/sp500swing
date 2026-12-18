@@ -1,7 +1,7 @@
 {
   "workspace": "momentum",
   "created_at": "2026-07-31T20:55:47.290Z",
-  "updated_at": "2026-12-18T14:20:27.790Z",
+  "updated_at": "2026-12-18T23:02:42.551Z",
   "initial_equity": 100000,
   "cash": 91743.71411418193,
   "positions": [
@@ -1787,9 +1787,15 @@
       "equity": 97662.55,
       "cash": 91743.71,
       "open_positions": 1
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 97662.55,
+      "cash": 91743.71,
+      "open_positions": 1
     }
   ],
-  "tracked_days": 93,
-  "last_market_date": "2026-12-17",
+  "tracked_days": 94,
+  "last_market_date": "2026-12-18",
   "rejected_signal_observations": []
 }
