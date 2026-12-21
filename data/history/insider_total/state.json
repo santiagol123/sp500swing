@@ -1,7 +1,7 @@
 {
   "workspace": "insider_total",
   "created_at": "2026-08-10T00:00:00.000Z",
-  "updated_at": "2026-12-21T05:57:44.260Z",
+  "updated_at": "2026-12-21T15:52:12.930Z",
   "initial_equity": 100000,
   "cash": 99509.8768299904,
   "positions": [],
@@ -3223,10 +3223,16 @@
       "equity": 99509.88,
       "cash": 99509.88,
       "open_positions": 0
+    },
+    {
+      "date": "2026-12-21",
+      "equity": 99509.88,
+      "cash": 99509.88,
+      "open_positions": 0
     }
   ],
-  "tracked_days": 93,
-  "last_market_date": "2026-12-18",
+  "tracked_days": 94,
+  "last_market_date": "2026-12-21",
   "rejected_signal_observations": [
     {
       "key": "INTC:2026-08-14:ESPERAR_CONFIRMACION_TECNICA",
@@ -4192,14 +4198,17 @@
       "reason": "4 insiders compraron 2,514,724 USD entre 2026-11-19 y 2026-12-14 | fuentes: SEC EDGAR 5 + Dataroma 1 | filtro S&P 500: menos de 2 insiders y compra senior individual < 500,000 USD; importe publicado en 3 dias < 250,000 USD; sin CEO/CFO/officer/director claro; rebote debil: RSI 36.8 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -2.0%, 1m -12.2%, RSI 36.8); esperar confirmacion",
       "entry_date": "2026-12-16",
       "entry_price": 86.35,
-      "latest_date": "2026-12-18",
-      "latest_price": 87.03,
-      "return_pct": 0.007875,
-      "mae_pct": 0.002779,
+      "latest_date": "2026-12-21",
+      "latest_price": 86.601,
+      "return_pct": 0.002907,
+      "mae_pct": -0.001737,
       "mfe_pct": 0.029415,
-      "status": "TRACKING",
+      "status": "COMPLETE",
       "signal_event_date": "2026-12-16",
-      "first_detected_at": "2026-12-17T00:24:31.266Z"
+      "first_detected_at": "2026-12-17T00:24:31.266Z",
+      "exit_date": "2026-12-21",
+      "exit_price": 86.601,
+      "exit_reason": "SHADOW_TIME_EXIT"
     }
   ]
 }
