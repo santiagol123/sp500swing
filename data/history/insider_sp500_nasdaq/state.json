@@ -1,7 +1,7 @@
 {
   "workspace": "insider_sp500_nasdaq",
   "created_at": "2026-08-11T19:25:21.306Z",
-  "updated_at": "2026-12-24T10:44:54.398Z",
+  "updated_at": "2026-12-24T17:52:10.628Z",
   "initial_equity": 100000,
   "cash": 89316.45269830027,
   "positions": [
@@ -16,10 +16,10 @@
       "cost_basis": 9928.98,
       "stop_price": 110.7645,
       "target_price": 126.588,
-      "last_price": 114.21,
-      "last_marked_date": "2026-12-23",
-      "unrealized_pnl": 99.09,
-      "unrealized_pct": 0.010484,
+      "last_price": 114.47,
+      "last_marked_date": "2026-12-24",
+      "unrealized_pnl": 121.92,
+      "unrealized_pct": 0.012785,
       "max_loss_stop_applied": false,
       "stop_loss_pct": 0.02,
       "signal_event_date": "2026-12-21",
@@ -13588,10 +13588,16 @@
       "equity": 99344.52,
       "cash": 89316.45,
       "open_positions": 1
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 99367.35,
+      "cash": 89316.45,
+      "open_positions": 1
     }
   ],
-  "tracked_days": 95,
-  "last_market_date": "2026-12-23",
+  "tracked_days": 96,
+  "last_market_date": "2026-12-24",
   "rejected_signal_observations": [
     {
       "key": "BORR:2026-10-16:ESPERAR_CONFIRMACION_TECNICA",
@@ -18569,11 +18575,11 @@
       "reason": "3 insiders compraron 104,659 USD entre 2026-11-23 y 2026-12-18 | fuentes: Dataroma 3 | filtro S&P 500 + Nasdaq-100 + NYSE: menos de 2 insiders y compra senior individual < 500,000 USD; importe publicado en 3 dias < 250,000 USD; importe total < 500,000 USD; rebote debil: RSI 27.3 bajo SMA20; caida acelerada bajo SMA20/SMA50 (1s -1.9%, 1m -11.6%, RSI 27.3); esperar confirmacion",
       "entry_date": "2026-12-21",
       "entry_price": 26.615,
-      "latest_date": "2026-12-23",
-      "latest_price": 27,
-      "return_pct": 0.014466,
+      "latest_date": "2026-12-24",
+      "latest_price": 27.315,
+      "return_pct": 0.026301,
       "mae_pct": -0.000939,
-      "mfe_pct": 0.01935,
+      "mfe_pct": 0.029495,
       "status": "TRACKING",
       "signal_event_date": "2026-12-21",
       "first_detected_at": "2026-12-21T15:52:34.477Z"
@@ -18586,9 +18592,9 @@
       "reason": "Compra senior material: DUNLAP MICHAEL S (Executive Chairman of Board, 10%) compro 113,997,375 USD entre 2026-12-17 y 2026-12-17 | fuentes: Dataroma 9 | filtro S&P 500 + Nasdaq-100 + NYSE: caida acelerada bajo SMA20/SMA50 (1s -2.8%, 1m -10.0%, RSI 31.2); esperar confirmacion",
       "entry_date": "2026-12-21",
       "entry_price": 110.08,
-      "latest_date": "2026-12-23",
-      "latest_price": 114.21,
-      "return_pct": 0.037518,
+      "latest_date": "2026-12-24",
+      "latest_price": 114.47,
+      "return_pct": 0.03988,
       "mae_pct": 0.006541,
       "mfe_pct": 0.041152,
       "status": "TRACKING",
