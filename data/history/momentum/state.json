@@ -1,7 +1,7 @@
 {
   "workspace": "momentum",
   "created_at": "2026-07-31T20:55:47.290Z",
-  "updated_at": "2026-12-24T19:39:08.035Z",
+  "updated_at": "2026-12-24T23:45:29.018Z",
   "initial_equity": 100000,
   "cash": 80024.20830836211,
   "positions": [
@@ -43,7 +43,7 @@
       "target_price": 121.4411,
       "last_price": 115.11,
       "last_marked_date": "2026-12-24",
-      "unrealized_pnl": 0,
+      "unrealized_pnl": -2.93,
       "unrealized_pct": 0,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
@@ -68,7 +68,7 @@
       "target_price": 543.8208,
       "last_price": 515.47,
       "last_marked_date": "2026-12-24",
-      "unrealized_pnl": 0,
+      "unrealized_pnl": -2.93,
       "unrealized_pct": 0,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,

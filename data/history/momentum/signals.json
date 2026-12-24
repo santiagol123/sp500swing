@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-24T19:39:08.034Z",
+  "computed_at": "2026-12-24T23:45:29.017Z",
   "market_date": "2026-12-24",
   "signals": [
     {
@@ -212,7 +212,7 @@
       "size_pct": 0,
       "authorized": false,
       "meta": {
-        "rank_today": 7,
+        "rank_today": 8,
         "rsi14": 69.83164,
         "macd_hist": 0.74896,
         "macd_hist_slope": 0.108865
@@ -236,7 +236,7 @@
       "size_pct": 0,
       "authorized": false,
       "meta": {
-        "rank_today": 8,
+        "rank_today": 7,
         "rsi14": 68.104494,
         "macd_hist": 0.312336,
         "macd_hist_slope": 0.090993
@@ -332,7 +332,7 @@
       "size_pct": 0,
       "authorized": false,
       "meta": {
-        "rank_today": 36,
+        "rank_today": 35,
         "rsi14": 57.796271,
         "macd_hist": 0.130248,
         "macd_hist_slope": -0.016747
@@ -550,7 +550,7 @@
       "size_pct": 0,
       "authorized": false,
       "meta": {
-        "rank_today": 7,
+        "rank_today": 8,
         "rsi14": 69.83164,
         "macd_hist": 0.74896,
         "macd_hist_slope": 0.108865
@@ -574,7 +574,7 @@
       "size_pct": 0,
       "authorized": false,
       "meta": {
-        "rank_today": 8,
+        "rank_today": 7,
         "rsi14": 68.104494,
         "macd_hist": 0.312336,
         "macd_hist_slope": 0.090993
@@ -670,7 +670,7 @@
       "size_pct": 0,
       "authorized": false,
       "meta": {
-        "rank_today": 36,
+        "rank_today": 35,
         "rsi14": 57.796271,
         "macd_hist": 0.130248,
         "macd_hist_slope": -0.016747
@@ -901,13 +901,13 @@
         "sector": "Information Technology",
         "rank_today": 1,
         "setup_type": "EXTENDED",
-        "score": 0.909959,
+        "score": 0.910199,
         "price": 500.95,
         "ret_1w": 0.075023,
         "ret_1m": 0.419162,
         "dist_sma50": 0.285283,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 1.140108,
+        "volume_ratio_20_60": 1.140839,
         "risk_flags": "EXTENDED_FROM_SMA50"
       },
       {
@@ -922,7 +922,7 @@
         "ret_1m": 0.417491,
         "dist_sma50": 0.237475,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 1.338502,
+        "volume_ratio_20_60": 1.338521,
         "risk_flags": "EXTENDED_FROM_SMA50"
       },
       {
@@ -937,7 +937,7 @@
         "ret_1m": 0.120959,
         "dist_sma50": 0.126046,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 1.213796,
+        "volume_ratio_20_60": 1.216132,
         "risk_flags": ""
       },
       {
@@ -946,13 +946,13 @@
         "sector": "Information Technology",
         "rank_today": 4,
         "setup_type": "HOT_MOMENTUM",
-        "score": 0.88887,
+        "score": 0.88863,
         "price": 32.82,
         "ret_1w": 0.063857,
         "ret_1m": 0.095826,
         "dist_sma50": 0.115907,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 1.145321,
+        "volume_ratio_20_60": 1.145327,
         "risk_flags": ""
       },
       {
@@ -967,7 +967,7 @@
         "ret_1m": 0.131248,
         "dist_sma50": 0.141866,
         "pct_from_52w_high": -0.012393,
-        "volume_ratio_20_60": 1.172013,
+        "volume_ratio_20_60": 1.172026,
         "risk_flags": ""
       },
       {
@@ -976,43 +976,43 @@
         "sector": "Information Technology",
         "rank_today": 6,
         "setup_type": "EXTENDED",
-        "score": 0.845727,
+        "score": 0.845487,
         "price": 202.14,
         "ret_1w": 0.126254,
         "ret_1m": 0.525585,
         "dist_sma50": 0.296045,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 1.143957,
+        "volume_ratio_20_60": 1.143975,
         "risk_flags": "EXTENDED_FROM_SMA50"
-      },
-      {
-        "ticker": "TKO",
-        "name": "TKO Group Holdings",
-        "sector": "Communication Services",
-        "rank_today": 7,
-        "setup_type": "HOT_MOMENTUM",
-        "score": 0.842125,
-        "price": 227.05,
-        "ret_1w": 0.078417,
-        "ret_1m": 0.202864,
-        "dist_sma50": 0.163521,
-        "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 1.058352,
-        "risk_flags": ""
       },
       {
         "ticker": "FOX",
         "name": "Fox Corporation (Class B)",
         "sector": "Communication Services",
-        "rank_today": 8,
+        "rank_today": 7,
         "setup_type": "NEAR_BREAKOUT",
-        "score": 0.841525,
+        "score": 0.842005,
         "price": 66.17,
         "ret_1w": 0.085644,
         "ret_1m": 0.131498,
         "dist_sma50": 0.100006,
         "pct_from_52w_high": -0.01337,
-        "volume_ratio_20_60": 1.201402,
+        "volume_ratio_20_60": 1.207979,
+        "risk_flags": ""
+      },
+      {
+        "ticker": "TKO",
+        "name": "TKO Group Holdings",
+        "sector": "Communication Services",
+        "rank_today": 8,
+        "setup_type": "HOT_MOMENTUM",
+        "score": 0.841885,
+        "price": 227.05,
+        "ret_1w": 0.078417,
+        "ret_1m": 0.202864,
+        "dist_sma50": 0.163521,
+        "pct_from_52w_high": 0,
+        "volume_ratio_20_60": 1.058364,
         "risk_flags": ""
       },
       {
@@ -1027,7 +1027,7 @@
         "ret_1m": 0.074259,
         "dist_sma50": 0.085573,
         "pct_from_52w_high": -0.069258,
-        "volume_ratio_20_60": 1.469305,
+        "volume_ratio_20_60": 1.469344,
         "risk_flags": ""
       },
       {
@@ -1042,7 +1042,7 @@
         "ret_1m": 0.058782,
         "dist_sma50": 0.066604,
         "pct_from_52w_high": -0.031979,
-        "volume_ratio_20_60": 1.312556,
+        "volume_ratio_20_60": 1.312562,
         "risk_flags": ""
       },
       {
@@ -1051,13 +1051,13 @@
         "sector": "Information Technology",
         "rank_today": 11,
         "setup_type": "NEAR_BREAKOUT",
-        "score": 0.82947,
+        "score": 0.83091,
         "price": 568.7,
         "ret_1w": 0.028446,
         "ret_1m": 0.075455,
         "dist_sma50": 0.088106,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 1.023599,
+        "volume_ratio_20_60": 1.028499,
         "risk_flags": ""
       },
       {
@@ -1066,13 +1066,13 @@
         "sector": "Information Technology",
         "rank_today": 12,
         "setup_type": "HOT_MOMENTUM",
-        "score": 0.829355,
+        "score": 0.828875,
         "price": 188.06,
         "ret_1w": 0.043039,
         "ret_1m": 0.150355,
         "dist_sma50": 0.115589,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 0.876754,
+        "volume_ratio_20_60": 0.876755,
         "risk_flags": ""
       },
       {
@@ -1087,7 +1087,7 @@
         "ret_1m": 0.084671,
         "dist_sma50": 0.073378,
         "pct_from_52w_high": -0.007843,
-        "volume_ratio_20_60": 1.052778,
+        "volume_ratio_20_60": 1.052784,
         "risk_flags": ""
       },
       {
@@ -1102,7 +1102,7 @@
         "ret_1m": 0.20758,
         "dist_sma50": 0.120735,
         "pct_from_52w_high": -0.123553,
-        "volume_ratio_20_60": 1.232645,
+        "volume_ratio_20_60": 1.232779,
         "risk_flags": ""
       },
       {
@@ -1117,7 +1117,7 @@
         "ret_1m": 0.079399,
         "dist_sma50": 0.066094,
         "pct_from_52w_high": -0.109924,
-        "volume_ratio_20_60": 1.286761,
+        "volume_ratio_20_60": 1.286787,
         "risk_flags": ""
       },
       {
@@ -1132,7 +1132,7 @@
         "ret_1m": 0.051216,
         "dist_sma50": 0.070886,
         "pct_from_52w_high": -0.001357,
-        "volume_ratio_20_60": 1.160992,
+        "volume_ratio_20_60": 1.161042,
         "risk_flags": ""
       },
       {
@@ -1141,13 +1141,13 @@
         "sector": "Information Technology",
         "rank_today": 17,
         "setup_type": "NORMAL",
-        "score": 0.796745,
+        "score": 0.795785,
         "price": 230.47,
         "ret_1w": 0.083188,
         "ret_1m": 0.163285,
         "dist_sma50": 0.134463,
         "pct_from_52w_high": -0.007322,
-        "volume_ratio_20_60": 0.944793,
+        "volume_ratio_20_60": 0.944814,
         "risk_flags": ""
       },
       {
@@ -1156,13 +1156,13 @@
         "sector": "Health Care",
         "rank_today": 18,
         "setup_type": "NORMAL",
-        "score": 0.795615,
+        "score": 0.795375,
         "price": 1049.51,
         "ret_1w": 0.025192,
         "ret_1m": 0.063236,
         "dist_sma50": 0.111509,
         "pct_from_52w_high": -0.010344,
-        "volume_ratio_20_60": 0.948881,
+        "volume_ratio_20_60": 0.948887,
         "risk_flags": ""
       },
       {
@@ -1171,13 +1171,13 @@
         "sector": "Communication Services",
         "rank_today": 19,
         "setup_type": "EXTENDED",
-        "score": 0.795219,
+        "score": 0.794979,
         "price": 184.47,
         "ret_1w": 0.065438,
         "ret_1m": 0.357695,
         "dist_sma50": 0.315386,
         "pct_from_52w_high": -0.256739,
-        "volume_ratio_20_60": 1.057782,
+        "volume_ratio_20_60": 1.057789,
         "risk_flags": "EXTENDED_FROM_SMA50, FAR_FROM_52W_HIGH"
       },
       {
@@ -1186,13 +1186,13 @@
         "sector": "Information Technology",
         "rank_today": 20,
         "setup_type": "EXTENDED",
-        "score": 0.794248,
+        "score": 0.794488,
         "price": 234.54,
         "ret_1w": 0.067692,
         "ret_1m": 0.391433,
         "dist_sma50": 0.238676,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 0.983301,
+        "volume_ratio_20_60": 0.983913,
         "risk_flags": "EXTENDED_FROM_SMA50"
       },
       {
@@ -1201,13 +1201,13 @@
         "sector": "Energy",
         "rank_today": 21,
         "setup_type": "NEAR_BREAKOUT",
-        "score": 0.79037,
+        "score": 0.79157,
         "price": 316.52,
         "ret_1w": 0.058879,
         "ret_1m": 0.117774,
         "dist_sma50": 0.071199,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 1.095072,
+        "volume_ratio_20_60": 1.098736,
         "risk_flags": ""
       },
       {
@@ -1216,13 +1216,13 @@
         "sector": "Information Technology",
         "rank_today": 22,
         "setup_type": "NEAR_BREAKOUT",
-        "score": 0.788485,
+        "score": 0.788005,
         "price": 342.37,
         "ret_1w": 0.056926,
         "ret_1m": 0.07918,
         "dist_sma50": 0.081016,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 0.970641,
+        "volume_ratio_20_60": 0.970643,
         "risk_flags": ""
       },
       {
@@ -1237,7 +1237,7 @@
         "ret_1m": 0.073492,
         "dist_sma50": 0.063178,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 0.956481,
+        "volume_ratio_20_60": 0.956608,
         "risk_flags": ""
       },
       {
@@ -1246,13 +1246,13 @@
         "sector": "Real Estate",
         "rank_today": 24,
         "setup_type": "NEAR_BREAKOUT",
-        "score": 0.785195,
+        "score": 0.784955,
         "price": 266.81,
         "ret_1w": 0.048575,
         "ret_1m": 0.088398,
         "dist_sma50": 0.087956,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 1.046986,
+        "volume_ratio_20_60": 1.047449,
         "risk_flags": ""
       },
       {
@@ -1261,13 +1261,13 @@
         "sector": "Real Estate",
         "rank_today": 25,
         "setup_type": "HOT_MOMENTUM",
-        "score": 0.78447,
+        "score": 0.78423,
         "price": 204.29,
         "ret_1w": 0.041605,
         "ret_1m": 0.117377,
         "dist_sma50": 0.085511,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 0.922224,
+        "volume_ratio_20_60": 0.922298,
         "risk_flags": ""
       },
       {
@@ -1282,7 +1282,7 @@
         "ret_1m": 0.062802,
         "dist_sma50": 0.035002,
         "pct_from_52w_high": -0.045444,
-        "volume_ratio_20_60": 1.687478,
+        "volume_ratio_20_60": 1.687933,
         "risk_flags": ""
       },
       {
@@ -1291,13 +1291,13 @@
         "sector": "Communication Services",
         "rank_today": 27,
         "setup_type": "NORMAL",
-        "score": 0.77575,
+        "score": 0.77551,
         "price": 27.36,
         "ret_1w": 0.071261,
         "ret_1m": 0.078014,
         "dist_sma50": 0.107289,
         "pct_from_52w_high": -0.122803,
-        "volume_ratio_20_60": 1.036105,
+        "volume_ratio_20_60": 1.036675,
         "risk_flags": ""
       },
       {
@@ -1312,38 +1312,38 @@
         "ret_1m": 0.116044,
         "dist_sma50": 0.090056,
         "pct_from_52w_high": -0.006029,
-        "volume_ratio_20_60": 1.26651,
+        "volume_ratio_20_60": 1.266514,
+        "risk_flags": ""
+      },
+      {
+        "ticker": "ICE",
+        "name": "Intercontinental Exchange",
+        "sector": "Financials",
+        "rank_today": 29,
+        "setup_type": "NEAR_BREAKOUT",
+        "score": 0.769495,
+        "price": 181.88,
+        "ret_1w": 0.045468,
+        "ret_1m": 0.043059,
+        "dist_sma50": 0.056151,
+        "pct_from_52w_high": -0.009068,
+        "volume_ratio_20_60": 1.061141,
         "risk_flags": ""
       },
       {
         "ticker": "CCI",
         "name": "Crown Castle",
         "sector": "Real Estate",
-        "rank_today": 29,
+        "rank_today": 30,
         "setup_type": "HOT_MOMENTUM",
-        "score": 0.76878,
+        "score": 0.769299,
         "price": 91.89,
         "ret_1w": 0.042901,
         "ret_1m": 0.124954,
         "dist_sma50": 0.078194,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 0.70745,
+        "volume_ratio_20_60": 0.709572,
         "risk_flags": "LOW_VOLUME_CONFIRMATION"
-      },
-      {
-        "ticker": "ICE",
-        "name": "Intercontinental Exchange",
-        "sector": "Financials",
-        "rank_today": 30,
-        "setup_type": "NEAR_BREAKOUT",
-        "score": 0.768535,
-        "price": 181.88,
-        "ret_1w": 0.045468,
-        "ret_1m": 0.043059,
-        "dist_sma50": 0.056151,
-        "pct_from_52w_high": -0.009068,
-        "volume_ratio_20_60": 1.05508,
-        "risk_flags": ""
       },
       {
         "ticker": "HCA",
@@ -1357,7 +1357,7 @@
         "ret_1m": 0.071694,
         "dist_sma50": 0.072683,
         "pct_from_52w_high": -0.047806,
-        "volume_ratio_20_60": 1.018297,
+        "volume_ratio_20_60": 1.018332,
         "risk_flags": ""
       },
       {
@@ -1366,13 +1366,13 @@
         "sector": "Communication Services",
         "rank_today": 32,
         "setup_type": "NEAR_BREAKOUT",
-        "score": 0.76744,
+        "score": 0.7672,
         "price": 197.5,
         "ret_1w": 0.049862,
         "ret_1m": 0.075532,
         "dist_sma50": 0.080532,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 1.05998,
+        "volume_ratio_20_60": 1.060075,
         "risk_flags": ""
       },
       {
@@ -1381,13 +1381,13 @@
         "sector": "Consumer Discretionary",
         "rank_today": 33,
         "setup_type": "NORMAL",
-        "score": 0.765985,
+        "score": 0.766225,
         "price": 244.86,
         "ret_1w": 0.057665,
         "ret_1m": 0.019401,
         "dist_sma50": 0.063118,
         "pct_from_52w_high": -0.002078,
-        "volume_ratio_20_60": 1.11087,
+        "volume_ratio_20_60": 1.112347,
         "risk_flags": ""
       },
       {
@@ -1396,43 +1396,43 @@
         "sector": "Financials",
         "rank_today": 34,
         "setup_type": "NORMAL",
-        "score": 0.762095,
+        "score": 0.761615,
         "price": 685.49,
         "ret_1w": 0.061508,
         "ret_1m": 0.05877,
         "dist_sma50": 0.055934,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 0.939387,
-        "risk_flags": ""
-      },
-      {
-        "ticker": "CME",
-        "name": "CME Group",
-        "sector": "Financials",
-        "rank_today": 35,
-        "setup_type": "NEAR_BREAKOUT",
-        "score": 0.76084,
-        "price": 321.96,
-        "ret_1w": 0.049892,
-        "ret_1m": 0.04534,
-        "dist_sma50": 0.042822,
-        "pct_from_52w_high": -0.001108,
-        "volume_ratio_20_60": 0.966343,
+        "volume_ratio_20_60": 0.939513,
         "risk_flags": ""
       },
       {
         "ticker": "CCL",
         "name": "Carnival Corporation",
         "sector": "Consumer Discretionary",
-        "rank_today": 36,
+        "rank_today": 35,
         "setup_type": "NORMAL",
-        "score": 0.76004,
+        "score": 0.76052,
         "price": 30.51,
         "ret_1w": 0.039877,
         "ret_1m": 0.074296,
         "dist_sma50": 0.060683,
         "pct_from_52w_high": -0.083312,
-        "volume_ratio_20_60": 1.024593,
+        "volume_ratio_20_60": 1.027203,
+        "risk_flags": ""
+      },
+      {
+        "ticker": "CME",
+        "name": "CME Group",
+        "sector": "Financials",
+        "rank_today": 36,
+        "setup_type": "NEAR_BREAKOUT",
+        "score": 0.76036,
+        "price": 321.96,
+        "ret_1w": 0.049892,
+        "ret_1m": 0.04534,
+        "dist_sma50": 0.042822,
+        "pct_from_52w_high": -0.001108,
+        "volume_ratio_20_60": 0.966349,
         "risk_flags": ""
       },
       {
@@ -1447,7 +1447,7 @@
         "ret_1m": 0.140767,
         "dist_sma50": 0.102765,
         "pct_from_52w_high": -0.143198,
-        "volume_ratio_20_60": 1.032142,
+        "volume_ratio_20_60": 1.032145,
         "risk_flags": ""
       },
       {
@@ -1456,13 +1456,13 @@
         "sector": "Financials",
         "rank_today": 38,
         "setup_type": "NORMAL",
-        "score": 0.7567,
+        "score": 0.75694,
         "price": 355.69,
         "ret_1w": 0.039421,
         "ret_1m": 0.025753,
         "dist_sma50": 0.054582,
         "pct_from_52w_high": -0.012164,
-        "volume_ratio_20_60": 1.053786,
+        "volume_ratio_20_60": 1.054935,
         "risk_flags": ""
       },
       {
@@ -1471,28 +1471,28 @@
         "sector": "Industrials",
         "rank_today": 39,
         "setup_type": "NORMAL",
-        "score": 0.755485,
+        "score": 0.755005,
         "price": 317.59,
         "ret_1w": 0.036149,
         "ret_1m": 0.028054,
         "dist_sma50": 0.043294,
         "pct_from_52w_high": -0.007398,
-        "volume_ratio_20_60": 1.030503,
+        "volume_ratio_20_60": 1.030532,
         "risk_flags": ""
       },
       {
-        "ticker": "FOXA",
-        "name": "Fox Corporation (Class A)",
-        "sector": "Communication Services",
+        "ticker": "ABNB",
+        "name": "Airbnb",
+        "sector": "Consumer Discretionary",
         "rank_today": 40,
-        "setup_type": "NORMAL",
-        "score": 0.755135,
-        "price": 74.13,
-        "ret_1w": 0.082506,
-        "ret_1m": 0.136615,
-        "dist_sma50": 0.100639,
-        "pct_from_52w_high": -0.016913,
-        "volume_ratio_20_60": 0.828443,
+        "setup_type": "NEAR_BREAKOUT",
+        "score": 0.75491,
+        "price": 184.62,
+        "ret_1w": 0.011894,
+        "ret_1m": 0.064767,
+        "dist_sma50": 0.032056,
+        "pct_from_52w_high": -0.030866,
+        "volume_ratio_20_60": 1.052555,
         "risk_flags": ""
       },
       {
@@ -1501,28 +1501,28 @@
         "sector": "Health Care",
         "rank_today": 41,
         "setup_type": "NORMAL",
-        "score": 0.75496,
+        "score": 0.75472,
         "price": 732.14,
         "ret_1w": 0.035705,
         "ret_1m": 0.028171,
         "dist_sma50": 0.094198,
         "pct_from_52w_high": 0,
-        "volume_ratio_20_60": 0.885345,
+        "volume_ratio_20_60": 0.885367,
         "risk_flags": ""
       },
       {
-        "ticker": "ABNB",
-        "name": "Airbnb",
-        "sector": "Consumer Discretionary",
+        "ticker": "FOXA",
+        "name": "Fox Corporation (Class A)",
+        "sector": "Communication Services",
         "rank_today": 42,
-        "setup_type": "NEAR_BREAKOUT",
-        "score": 0.75491,
-        "price": 184.62,
-        "ret_1w": 0.011894,
-        "ret_1m": 0.064767,
-        "dist_sma50": 0.032056,
-        "pct_from_52w_high": -0.030866,
-        "volume_ratio_20_60": 1.052543,
+        "setup_type": "NORMAL",
+        "score": 0.754415,
+        "price": 74.13,
+        "ret_1w": 0.082506,
+        "ret_1m": 0.136615,
+        "dist_sma50": 0.100639,
+        "pct_from_52w_high": -0.016913,
+        "volume_ratio_20_60": 0.828443,
         "risk_flags": ""
       },
       {
@@ -1537,7 +1537,7 @@
         "ret_1m": 0.030231,
         "dist_sma50": 0.077998,
         "pct_from_52w_high": -0.075652,
-        "volume_ratio_20_60": 1.489994,
+        "volume_ratio_20_60": 1.489996,
         "risk_flags": ""
       },
       {
@@ -1546,35 +1546,20 @@
         "sector": "Health Care",
         "rank_today": 44,
         "setup_type": "NEAR_BREAKOUT",
-        "score": 0.74866,
+        "score": 0.74842,
         "price": 363.28,
         "ret_1w": 0.039844,
         "ret_1m": 0.038893,
         "dist_sma50": 0.047312,
         "pct_from_52w_high": -0.019151,
-        "volume_ratio_20_60": 1.03779,
-        "risk_flags": ""
-      },
-      {
-        "ticker": "OMC",
-        "name": "Omnicom Group",
-        "sector": "Communication Services",
-        "rank_today": 45,
-        "setup_type": "NEAR_BREAKOUT",
-        "score": 0.748095,
-        "price": 91.25,
-        "ret_1w": 0.074794,
-        "ret_1m": 0.032274,
-        "dist_sma50": 0.058252,
-        "pct_from_52w_high": -0.029606,
-        "volume_ratio_20_60": 1.074036,
+        "volume_ratio_20_60": 1.037872,
         "risk_flags": ""
       },
       {
         "ticker": "CPRT",
         "name": "Copart",
         "sector": "Industrials",
-        "rank_today": 46,
+        "rank_today": 45,
         "setup_type": "NORMAL",
         "score": 0.747755,
         "price": 34.14,
@@ -1582,7 +1567,22 @@
         "ret_1m": 0.055332,
         "dist_sma50": 0.101006,
         "pct_from_52w_high": -0.178142,
-        "volume_ratio_20_60": 1.222784,
+        "volume_ratio_20_60": 1.222797,
+        "risk_flags": ""
+      },
+      {
+        "ticker": "OMC",
+        "name": "Omnicom Group",
+        "sector": "Communication Services",
+        "rank_today": 46,
+        "setup_type": "NEAR_BREAKOUT",
+        "score": 0.747615,
+        "price": 91.25,
+        "ret_1w": 0.074794,
+        "ret_1m": 0.032274,
+        "dist_sma50": 0.058252,
+        "pct_from_52w_high": -0.029606,
+        "volume_ratio_20_60": 1.074076,
         "risk_flags": ""
       },
       {
@@ -1591,13 +1591,13 @@
         "sector": "Communication Services",
         "rank_today": 47,
         "setup_type": "EXTENDED",
-        "score": 0.738754,
+        "score": 0.738274,
         "price": 505.65,
         "ret_1w": 0.123467,
         "ret_1m": 0.326782,
         "dist_sma50": 0.362018,
         "pct_from_52w_high": -0.292035,
-        "volume_ratio_20_60": 1.041423,
+        "volume_ratio_20_60": 1.04251,
         "risk_flags": "EXTENDED_FROM_SMA50, FAR_FROM_52W_HIGH"
       },
       {
@@ -1612,7 +1612,7 @@
         "ret_1m": 0.014586,
         "dist_sma50": 0.041364,
         "pct_from_52w_high": -0.010158,
-        "volume_ratio_20_60": 0.958271,
+        "volume_ratio_20_60": 0.958394,
         "risk_flags": ""
       },
       {
@@ -1621,13 +1621,13 @@
         "sector": "Health Care",
         "rank_today": 49,
         "setup_type": "NORMAL",
-        "score": 0.73433,
+        "score": 0.734331,
         "price": 250.86,
         "ret_1w": 0.036397,
         "ret_1m": 0.103263,
         "dist_sma50": 0.082498,
         "pct_from_52w_high": -0.067435,
-        "volume_ratio_20_60": 0.794664,
+        "volume_ratio_20_60": 0.794712,
         "risk_flags": ""
       },
       {
@@ -1642,7 +1642,7 @@
         "ret_1m": -0.002861,
         "dist_sma50": 0.044635,
         "pct_from_52w_high": -0.017615,
-        "volume_ratio_20_60": 1.102173,
+        "volume_ratio_20_60": 1.102207,
         "risk_flags": ""
       }
     ],
