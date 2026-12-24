@@ -1,7 +1,7 @@
 {
   "workspace": "insider_sp500_nasdaq",
   "created_at": "2026-08-11T19:25:21.306Z",
-  "updated_at": "2026-12-23T21:26:19.858Z",
+  "updated_at": "2026-12-24T02:49:26.872Z",
   "initial_equity": 100000,
   "cash": 89316.45269830027,
   "positions": [
@@ -18572,7 +18572,7 @@
       "latest_date": "2026-12-23",
       "latest_price": 27,
       "return_pct": 0.014466,
-      "mae_pct": 0.0062,
+      "mae_pct": -0.000939,
       "mfe_pct": 0.01935,
       "status": "TRACKING",
       "signal_event_date": "2026-12-21",
@@ -18589,7 +18589,7 @@
       "latest_date": "2026-12-23",
       "latest_price": 114.21,
       "return_pct": 0.037518,
-      "mae_pct": 0.027571,
+      "mae_pct": 0.006541,
       "mfe_pct": 0.041152,
       "status": "TRACKING",
       "signal_event_date": "2026-12-21",
