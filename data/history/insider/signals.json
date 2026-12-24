@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-24T02:48:56.092Z",
+  "computed_at": "2026-12-24T10:44:24.455Z",
   "market_date": "2026-12-23",
   "signals": [
     {
@@ -258,7 +258,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 47.11942675260016,
+        "rsi14": 47.11942675260179,
         "volatility_20d": 0.16644579289103434
       }
     },
@@ -420,7 +420,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 49.87902609723843,
+        "rsi14": 49.879026097217945,
         "volatility_20d": 0.4733186402701126
       }
     },
@@ -614,7 +614,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 61.52881914449698,
+        "rsi14": 61.52881914487374,
         "volatility_20d": 0.29653094371081223
       }
     },
@@ -674,7 +674,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 53.10752127131534,
+        "rsi14": 53.10752127024311,
         "volatility_20d": 0.4405694749052171
       }
     },
@@ -734,7 +734,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 45.17109180569254,
+        "rsi14": 45.17109180689143,
         "volatility_20d": 0.40341312283739666
       }
     },
@@ -794,7 +794,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 42.78061672720739,
+        "rsi14": 42.78061672700504,
         "volatility_20d": 0.25889597190166735
       }
     },
@@ -854,7 +854,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 41.83796588526312,
+        "rsi14": 41.837965855897885,
         "volatility_20d": 0.33184800385876534
       }
     }
@@ -863,7 +863,7 @@
   "diagnostics": {
     "universe_source": "wikipedia",
     "universe_count": 503,
-    "elapsed_ms": 68316,
+    "elapsed_ms": 63715,
     "cache_only": false,
     "bootstrap_signals": false,
     "companies_with_buys": 65,
@@ -872,7 +872,7 @@
     "portfolio_entry_count": 2,
     "price_download_failed": 0,
     "filings_seen": 6777,
-    "filings_fetched": 32,
+    "filings_fetched": 0,
     "missing_cik": 0,
     "scanned": 503,
     "reentry_blocked_count": 0,
