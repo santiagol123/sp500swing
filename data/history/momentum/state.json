@@ -1,9 +1,9 @@
 {
   "workspace": "momentum",
   "created_at": "2026-07-31T20:55:47.290Z",
-  "updated_at": "2026-12-24T07:49:36.700Z",
+  "updated_at": "2026-12-24T19:39:08.035Z",
   "initial_equity": 100000,
-  "cash": 91743.71411418193,
+  "cash": 80024.20830836211,
   "positions": [
     {
       "ticker": "WBD",
@@ -28,6 +28,56 @@
         "rsi14": 75.229396,
         "macd_hist": 0.064075,
         "macd_hist_slope": 0.178269
+      }
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq, Inc.",
+      "sector": "Financials",
+      "family": "LEADER_CONTINUATION",
+      "entry_date": "2026-12-24",
+      "entry_price": 115.11,
+      "qty": 50.880241,
+      "cost_basis": 5859.75,
+      "stop_price": 111.8869,
+      "target_price": 121.4411,
+      "last_price": 115.11,
+      "last_marked_date": "2026-12-24",
+      "unrealized_pnl": 0,
+      "unrealized_pct": 0,
+      "max_loss_stop_applied": false,
+      "stop_loss_pct": null,
+      "signal_event_date": null,
+      "signal_meta": {
+        "rank_today": 13,
+        "rsi14": 65.04163,
+        "macd_hist": 0.04854,
+        "macd_hist_slope": 0.117485
+      }
+    },
+    {
+      "ticker": "HCA",
+      "name": "HCA Healthcare",
+      "sector": "Health Care",
+      "family": "LEADER_CONTINUATION",
+      "entry_date": "2026-12-24",
+      "entry_price": 515.47,
+      "qty": 11.362105,
+      "cost_basis": 5859.75,
+      "stop_price": 501.0368,
+      "target_price": 543.8208,
+      "last_price": 515.47,
+      "last_marked_date": "2026-12-24",
+      "unrealized_pnl": 0,
+      "unrealized_pct": 0,
+      "max_loss_stop_applied": false,
+      "stop_loss_pct": null,
+      "signal_event_date": null,
+      "signal_meta": {
+        "rank_today": 31,
+        "rsi14": 65.873951,
+        "macd_hist": 4.17526,
+        "macd_hist_slope": 0.670591
       }
     }
   ],
@@ -1811,9 +1861,15 @@
       "equity": 97662.55,
       "cash": 91743.71,
       "open_positions": 1
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 97656.69,
+      "cash": 80024.21,
+      "open_positions": 3
     }
   ],
-  "tracked_days": 97,
-  "last_market_date": "2026-12-23",
+  "tracked_days": 98,
+  "last_market_date": "2026-12-24",
   "rejected_signal_observations": []
 }
