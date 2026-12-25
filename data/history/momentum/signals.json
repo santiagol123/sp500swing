@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-24T23:45:29.017Z",
+  "computed_at": "2026-12-25T08:02:49.963Z",
   "market_date": "2026-12-24",
   "signals": [
     {
@@ -1036,7 +1036,7 @@
         "sector": "Industrials",
         "rank_today": 10,
         "setup_type": "NEAR_BREAKOUT",
-        "score": 0.832275,
+        "score": 0.831635,
         "price": 215.45,
         "ret_1w": 0.051591,
         "ret_1m": 0.058782,
@@ -1096,7 +1096,7 @@
         "sector": "Information Technology",
         "rank_today": 14,
         "setup_type": "EARLY_MOMENTUM",
-        "score": 0.819455,
+        "score": 0.819245,
         "price": 284.53,
         "ret_1w": 0.050624,
         "ret_1m": 0.20758,
@@ -1276,7 +1276,7 @@
         "sector": "Energy",
         "rank_today": 26,
         "setup_type": "NEAR_BREAKOUT",
-        "score": 0.779085,
+        "score": 0.779045,
         "price": 314.6,
         "ret_1w": 0.029214,
         "ret_1m": 0.062802,
@@ -1291,7 +1291,7 @@
         "sector": "Communication Services",
         "rank_today": 27,
         "setup_type": "NORMAL",
-        "score": 0.77551,
+        "score": 0.7753,
         "price": 27.36,
         "ret_1w": 0.071261,
         "ret_1m": 0.078014,
