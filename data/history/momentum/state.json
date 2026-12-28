@@ -1,9 +1,9 @@
 {
   "workspace": "momentum",
   "created_at": "2026-07-31T20:55:47.290Z",
-  "updated_at": "2026-12-28T08:48:20.115Z",
+  "updated_at": "2026-12-28T23:29:48.421Z",
   "initial_equity": 100000,
-  "cash": 80024.20830836211,
+  "cash": 68311.31841667945,
   "positions": [
     {
       "ticker": "WBD",
@@ -41,10 +41,10 @@
       "cost_basis": 5859.75,
       "stop_price": 111.8869,
       "target_price": 121.4411,
-      "last_price": 115.11,
-      "last_marked_date": "2026-12-24",
-      "unrealized_pnl": -2.93,
-      "unrealized_pct": 0,
+      "last_price": 114.51,
+      "last_marked_date": "2026-12-28",
+      "unrealized_pnl": -33.45,
+      "unrealized_pct": -0.005212,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -66,10 +66,10 @@
       "cost_basis": 5859.75,
       "stop_price": 501.0368,
       "target_price": 543.8208,
-      "last_price": 515.47,
-      "last_marked_date": "2026-12-24",
-      "unrealized_pnl": -2.93,
-      "unrealized_pct": 0,
+      "last_price": 513.82,
+      "last_marked_date": "2026-12-28",
+      "unrealized_pnl": -21.67,
+      "unrealized_pct": -0.003201,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -78,6 +78,56 @@
         "rsi14": 65.873951,
         "macd_hist": 4.17526,
         "macd_hist_slope": 0.670591
+      }
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "sector": "Communication Services",
+      "family": "LEADER_CONTINUATION",
+      "entry_date": "2026-12-28",
+      "entry_price": 135.3,
+      "qty": 43.263253,
+      "cost_basis": 5856.44,
+      "stop_price": 131.5116,
+      "target_price": 142.7415,
+      "last_price": 135.3,
+      "last_marked_date": "2026-12-28",
+      "unrealized_pnl": 0,
+      "unrealized_pct": 0,
+      "max_loss_stop_applied": false,
+      "stop_loss_pct": null,
+      "signal_event_date": null,
+      "signal_meta": {
+        "rank_today": 3,
+        "rsi14": 68.760494,
+        "macd_hist": 0.074966,
+        "macd_hist_slope": 0.061129
+      }
+    },
+    {
+      "ticker": "AMT",
+      "name": "American Tower",
+      "sector": "Real Estate",
+      "family": "LEADER_CONTINUATION",
+      "entry_date": "2026-12-28",
+      "entry_price": 204.34,
+      "qty": 28.645973,
+      "cost_basis": 5856.44,
+      "stop_price": 198.6185,
+      "target_price": 215.5787,
+      "last_price": 204.34,
+      "last_marked_date": "2026-12-28",
+      "unrealized_pnl": 0,
+      "unrealized_pct": 0,
+      "max_loss_stop_applied": false,
+      "stop_loss_pct": null,
+      "signal_event_date": null,
+      "signal_meta": {
+        "rank_today": 20,
+        "rsi14": 73.675385,
+        "macd_hist": 1.365136,
+        "macd_hist_slope": -0.036817
       }
     }
   ],
@@ -1867,9 +1917,15 @@
       "equity": 97656.69,
       "cash": 80024.21,
       "open_positions": 3
+    },
+    {
+      "date": "2026-12-28",
+      "equity": 97601.56,
+      "cash": 68311.32,
+      "open_positions": 5
     }
   ],
-  "tracked_days": 98,
-  "last_market_date": "2026-12-24",
+  "tracked_days": 99,
+  "last_market_date": "2026-12-28",
   "rejected_signal_observations": []
 }
