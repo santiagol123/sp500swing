@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-29T02:00:59.521Z",
+  "computed_at": "2026-12-29T09:47:18.752Z",
   "market_date": "2026-12-28",
   "signals": [
     {
@@ -258,7 +258,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 50.53975765970842,
+        "rsi14": 50.53975765966691,
         "volatility_20d": 0.15105639122546027
       }
     },
@@ -346,7 +346,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 49.98838150608042,
+        "rsi14": 49.98838150608438,
         "volatility_20d": 0.4653609352551816
       }
     },
@@ -406,7 +406,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 46.81817285748047,
+        "rsi14": 46.81817285729609,
         "volatility_20d": 0.45754292310433015
       }
     },
@@ -554,7 +554,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 46.71694215552714,
+        "rsi14": 46.71694215540251,
         "volatility_20d": 0.23881424774404011
       }
     },
@@ -614,7 +614,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 61.40149677622008,
+        "rsi14": 61.401496798871854,
         "volatility_20d": 0.30157972847918835
       }
     },
@@ -674,7 +674,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 52.93490362711136,
+        "rsi14": 52.934903628128865,
         "volatility_20d": 0.42790125708643284
       }
     },
@@ -734,7 +734,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 47.650477461551006,
+        "rsi14": 47.650477459752246,
         "volatility_20d": 0.3733607976821328
       }
     },
@@ -794,7 +794,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 46.8067048688439,
+        "rsi14": 46.806704868881035,
         "volatility_20d": 0.2476193923715267
       }
     },
@@ -854,7 +854,7 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 44.06323927133926,
+        "rsi14": 44.063239287683245,
         "volatility_20d": 0.3325176870157873
       }
     }
@@ -863,7 +863,7 @@
   "diagnostics": {
     "universe_source": "wikipedia",
     "universe_count": 503,
-    "elapsed_ms": 70548,
+    "elapsed_ms": 63736,
     "cache_only": false,
     "bootstrap_signals": false,
     "companies_with_buys": 64,
@@ -872,7 +872,7 @@
     "portfolio_entry_count": 1,
     "price_download_failed": 0,
     "filings_seen": 6646,
-    "filings_fetched": 34,
+    "filings_fetched": 0,
     "missing_cik": 0,
     "scanned": 503,
     "reentry_blocked_count": 0,
