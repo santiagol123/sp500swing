@@ -1,9 +1,9 @@
 {
   "workspace": "momentum",
   "created_at": "2026-07-31T20:55:47.290Z",
-  "updated_at": "2026-12-30T08:33:14.306Z",
+  "updated_at": "2026-12-30T20:25:09.134Z",
   "initial_equity": 100000,
-  "cash": 51728.155407813254,
+  "cash": 63582.905407813254,
   "positions": [
     {
       "ticker": "WBD",
@@ -41,10 +41,10 @@
       "cost_basis": 5859.75,
       "stop_price": 111.8869,
       "target_price": 121.4411,
-      "last_price": 115.51,
-      "last_marked_date": "2026-12-29",
-      "unrealized_pnl": 17.43,
-      "unrealized_pct": 0.003475,
+      "last_price": 115.355,
+      "last_marked_date": "2026-12-30",
+      "unrealized_pnl": 9.54,
+      "unrealized_pct": 0.002128,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -66,10 +66,10 @@
       "cost_basis": 5859.75,
       "stop_price": 501.0368,
       "target_price": 543.8208,
-      "last_price": 512.33,
-      "last_marked_date": "2026-12-29",
-      "unrealized_pnl": -38.6,
-      "unrealized_pct": -0.006092,
+      "last_price": 513.6,
+      "last_marked_date": "2026-12-30",
+      "unrealized_pnl": -24.17,
+      "unrealized_pct": -0.003628,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -91,10 +91,10 @@
       "cost_basis": 5856.44,
       "stop_price": 131.5116,
       "target_price": 142.7415,
-      "last_price": 135.5,
-      "last_marked_date": "2026-12-29",
-      "unrealized_pnl": 5.73,
-      "unrealized_pct": 0.001478,
+      "last_price": 134.85,
+      "last_marked_date": "2026-12-30",
+      "unrealized_pnl": -22.39,
+      "unrealized_pct": -0.003326,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -103,31 +103,6 @@
         "rsi14": 68.760494,
         "macd_hist": 0.074966,
         "macd_hist_slope": 0.061129
-      }
-    },
-    {
-      "ticker": "AMT",
-      "name": "American Tower",
-      "sector": "Real Estate",
-      "family": "LEADER_CONTINUATION",
-      "entry_date": "2026-12-28",
-      "entry_price": 204.34,
-      "qty": 28.645973,
-      "cost_basis": 5856.44,
-      "stop_price": 198.6185,
-      "target_price": 215.5787,
-      "last_price": 200.89,
-      "last_marked_date": "2026-12-29",
-      "unrealized_pnl": -101.75,
-      "unrealized_pct": -0.016884,
-      "max_loss_stop_applied": false,
-      "stop_loss_pct": null,
-      "signal_event_date": null,
-      "signal_meta": {
-        "rank_today": 20,
-        "rsi14": 73.675385,
-        "macd_hist": 1.365136,
-        "macd_hist_slope": -0.036817
       }
     },
     {
@@ -141,10 +116,10 @@
       "cost_basis": 5853.22,
       "stop_price": 311.3705,
       "target_price": 337.9587,
-      "last_price": 320.14,
-      "last_marked_date": "2026-12-29",
-      "unrealized_pnl": -6.57,
-      "unrealized_pct": -0.000624,
+      "last_price": 317.073,
+      "last_marked_date": "2026-12-30",
+      "unrealized_pnl": -62.59,
+      "unrealized_pct": -0.010199,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -166,10 +141,10 @@
       "cost_basis": 4877.69,
       "stop_price": 208.7516,
       "target_price": 226.5771,
-      "last_price": 214.82,
-      "last_marked_date": "2026-12-29",
-      "unrealized_pnl": -1.19,
-      "unrealized_pct": 0.000256,
+      "last_price": 213.7,
+      "last_marked_date": "2026-12-30",
+      "unrealized_pnl": -26.62,
+      "unrealized_pct": -0.004959,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -178,31 +153,6 @@
         "rsi14": 62.405854,
         "macd_hist": 0.461798,
         "macd_hist_slope": 0.015772
-      }
-    },
-    {
-      "ticker": "GEN",
-      "name": "Gen Digital",
-      "sector": "Information Technology",
-      "family": "LEADER_CONTINUATION",
-      "entry_date": "2026-12-29",
-      "entry_price": 33.33,
-      "qty": 175.497436,
-      "cost_basis": 5852.25,
-      "stop_price": 32.3968,
-      "target_price": 35.1632,
-      "last_price": 33.33,
-      "last_marked_date": "2026-12-29",
-      "unrealized_pnl": 0,
-      "unrealized_pct": 0,
-      "max_loss_stop_applied": false,
-      "stop_loss_pct": null,
-      "signal_event_date": null,
-      "signal_meta": {
-        "rank_today": 13,
-        "rsi14": 64.847902,
-        "macd_hist": 0.042453,
-        "macd_hist_slope": 0.04456
       }
     }
   ],
@@ -1402,6 +1352,58 @@
         "macd_hist": 1.402987,
         "macd_hist_slope": 0.015626
       }
+    },
+    {
+      "ticker": "AMT",
+      "name": "American Tower",
+      "sector": "Real Estate",
+      "family": "LEADER_CONTINUATION",
+      "entry_date": "2026-12-28",
+      "entry_price": 204.34,
+      "exit_date": "2026-12-30",
+      "exit_price": 198.6185,
+      "exit_reason": "STOP",
+      "qty": 28.645973,
+      "cost_basis": 5856.44,
+      "proceeds": 5686.78,
+      "pnl": -169.66,
+      "pnl_pct": -0.028971,
+      "r_multiple": -1,
+      "hold_days": 2,
+      "stop_price": 198.6185,
+      "target_price": 215.5787,
+      "signal_meta": {
+        "rank_today": 20,
+        "rsi14": 73.675385,
+        "macd_hist": 1.365136,
+        "macd_hist_slope": -0.036817
+      }
+    },
+    {
+      "ticker": "GEN",
+      "name": "Gen Digital",
+      "sector": "Information Technology",
+      "family": "LEADER_CONTINUATION",
+      "entry_date": "2026-12-29",
+      "entry_price": 33.33,
+      "exit_date": "2026-12-30",
+      "exit_price": 35.1632,
+      "exit_reason": "OBJETIVO",
+      "qty": 175.497436,
+      "cost_basis": 5852.25,
+      "proceeds": 6167.97,
+      "pnl": 315.72,
+      "pnl_pct": 0.053948,
+      "r_multiple": 1.964,
+      "hold_days": 1,
+      "stop_price": 32.3968,
+      "target_price": 35.1632,
+      "signal_meta": {
+        "rank_today": 13,
+        "rsi14": 64.847902,
+        "macd_hist": 0.042453,
+        "macd_hist_slope": 0.04456
+      }
     }
   ],
   "equity_curve": [
@@ -2004,9 +2006,15 @@
       "equity": 97534.65,
       "cash": 51728.16,
       "open_positions": 8
+    },
+    {
+      "date": "2026-12-30",
+      "equity": 97682.36,
+      "cash": 63582.91,
+      "open_positions": 6
     }
   ],
-  "tracked_days": 100,
-  "last_market_date": "2026-12-29",
+  "tracked_days": 101,
+  "last_market_date": "2026-12-30",
   "rejected_signal_observations": []
 }
