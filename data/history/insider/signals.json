@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-30T15:21:46.076Z",
+  "computed_at": "2026-12-30T21:31:25.783Z",
   "market_date": "2026-12-30",
   "signals": [
     {
@@ -11,12 +11,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-25, demasiado antiguo (35 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 248,
-      "entry_zone_low": 244.28,
-      "entry_zone_high": 252.96,
-      "invalid_below_price": 220.72,
-      "target_price": 302.56,
-      "risk_reward_ratio": 1.9999999999999998,
+      "last_close": 244.52,
+      "entry_zone_low": 240.8522,
+      "entry_zone_high": 249.4104,
+      "invalid_below_price": 217.6228,
+      "target_price": 298.3144,
+      "risk_reward_ratio": 1.999999999999998,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 60,
@@ -72,8 +72,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 49.304876121642046,
-        "volatility_20d": 0.8420169661960498
+        "rsi14": 48.20892107706613,
+        "volatility_20d": 0.8431979188721918
       }
     },
     {
@@ -85,12 +85,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-09-30, demasiado antiguo (91 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 224.93,
-      "entry_zone_low": 221.55605,
-      "entry_zone_high": 229.42860000000002,
-      "invalid_below_price": 211.4342,
-      "target_price": 251.92160000000004,
-      "risk_reward_ratio": 2.0000000000000013,
+      "last_close": 221.99,
+      "entry_zone_low": 218.66015000000002,
+      "entry_zone_high": 226.4298,
+      "invalid_below_price": 208.6706,
+      "target_price": 248.62880000000004,
+      "risk_reward_ratio": 2.0000000000000018,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 58.1,
@@ -258,8 +258,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 52.19275153659128,
-        "volatility_20d": 0.1503347199841478
+        "rsi14": 46.226888557306076,
+        "volatility_20d": 0.1570835665448667
       }
     },
     {
@@ -271,11 +271,11 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-25, demasiado antiguo (35 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 332.725,
-      "entry_zone_low": 327.734125,
-      "entry_zone_high": 339.3795,
-      "invalid_below_price": 312.7615,
-      "target_price": 372.65200000000004,
+      "last_close": 331.14,
+      "entry_zone_low": 326.17289999999997,
+      "entry_zone_high": 337.76279999999997,
+      "invalid_below_price": 311.2716,
+      "target_price": 370.8768,
       "risk_reward_ratio": 2.000000000000001,
       "size_pct": 0,
       "authorized": false,
@@ -346,8 +346,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 48.29433080006121,
-        "volatility_20d": 0.40175205330539165
+        "rsi14": 47.48135930285198,
+        "volatility_20d": 0.40193264609622076
       }
     },
     {
@@ -359,12 +359,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-10-26, demasiado antiguo (65 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 231.58,
-      "entry_zone_low": 228.1063,
-      "entry_zone_high": 236.2116,
-      "invalid_below_price": 217.6852,
-      "target_price": 259.36960000000005,
-      "risk_reward_ratio": 2.0000000000000013,
+      "last_close": 231.25,
+      "entry_zone_low": 227.78125,
+      "entry_zone_high": 235.875,
+      "invalid_below_price": 217.375,
+      "target_price": 259,
+      "risk_reward_ratio": 2.0000000000000018,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -406,8 +406,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 50.03116157240822,
-        "volatility_20d": 0.42940457045096087
+        "rsi14": 49.77604947645859,
+        "volatility_20d": 0.42932094788095326
       }
     },
     {
@@ -419,12 +419,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-17, demasiado antiguo (43 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 161.32,
-      "entry_zone_low": 158.90019999999998,
-      "entry_zone_high": 164.5464,
-      "invalid_below_price": 151.64079999999998,
-      "target_price": 180.6784,
-      "risk_reward_ratio": 2,
+      "last_close": 160.59,
+      "entry_zone_low": 158.18115,
+      "entry_zone_high": 163.80180000000001,
+      "invalid_below_price": 150.9546,
+      "target_price": 179.8608,
+      "risk_reward_ratio": 2.000000000000001,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -480,8 +480,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 47.46642839806945,
-        "volatility_20d": 0.3036201512442962
+        "rsi14": 46.179228368465374,
+        "volatility_20d": 0.30280259648164487
       }
     },
     {
@@ -493,12 +493,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-12-14, demasiado antiguo (16 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 88.1,
-      "entry_zone_low": 86.7785,
-      "entry_zone_high": 89.862,
-      "invalid_below_price": 82.814,
-      "target_price": 98.672,
-      "risk_reward_ratio": 2.0000000000000013,
+      "last_close": 87.88,
+      "entry_zone_low": 86.56179999999999,
+      "entry_zone_high": 89.63759999999999,
+      "invalid_below_price": 82.60719999999999,
+      "target_price": 98.4256,
+      "risk_reward_ratio": 2.0000000000000004,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -554,8 +554,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 43.956454772451494,
-        "volatility_20d": 0.19650062715569952
+        "rsi14": 43.353234809358725,
+        "volatility_20d": 0.19673229307138762
       }
     },
     {
@@ -567,12 +567,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-24, demasiado antiguo (36 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 74.38,
-      "entry_zone_low": 73.26429999999999,
-      "entry_zone_high": 75.8676,
-      "invalid_below_price": 69.9172,
-      "target_price": 83.3056,
-      "risk_reward_ratio": 2.000000000000001,
+      "last_close": 74.04,
+      "entry_zone_low": 72.9294,
+      "entry_zone_high": 75.52080000000001,
+      "invalid_below_price": 69.5976,
+      "target_price": 82.92480000000002,
+      "risk_reward_ratio": 1.9999999999999991,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 38.3,
@@ -614,8 +614,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 61.68760583482419,
-        "volatility_20d": 0.2708624033139267
+        "rsi14": 60.144937468700654,
+        "volatility_20d": 0.27233657309085224
       }
     },
     {
@@ -627,12 +627,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-12, demasiado antiguo (48 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 581.13,
-      "entry_zone_low": 572.41305,
-      "entry_zone_high": 592.7526,
-      "invalid_below_price": 546.2622,
-      "target_price": 650.8656000000001,
-      "risk_reward_ratio": 2.000000000000002,
+      "last_close": 574.12,
+      "entry_zone_low": 565.5082,
+      "entry_zone_high": 585.6024,
+      "invalid_below_price": 539.6727999999999,
+      "target_price": 643.0144,
+      "risk_reward_ratio": 1.999999999999998,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 32.8,
@@ -674,8 +674,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 51.07324863098567,
-        "volatility_20d": 0.40966686486580384
+        "rsi14": 48.6801737904287,
+        "volatility_20d": 0.4136044943686406
       }
     },
     {
@@ -687,12 +687,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-11-06, demasiado antiguo (54 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 87.66,
-      "entry_zone_low": 86.3451,
-      "entry_zone_high": 89.4132,
-      "invalid_below_price": 82.40039999999999,
-      "target_price": 98.17920000000001,
-      "risk_reward_ratio": 1.9999999999999993,
+      "last_close": 86.26,
+      "entry_zone_low": 84.9661,
+      "entry_zone_high": 87.9852,
+      "invalid_below_price": 81.0844,
+      "target_price": 96.61120000000001,
+      "risk_reward_ratio": 2.000000000000001,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 32.1,
@@ -734,8 +734,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 45.165875070999434,
-        "volatility_20d": 0.37077700559960636
+        "rsi14": 42.207343421577335,
+        "volatility_20d": 0.3753238751383058
       }
     },
     {
@@ -747,12 +747,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-12-09, demasiado antiguo (21 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 19.03,
-      "entry_zone_low": 18.74455,
-      "entry_zone_high": 19.410600000000002,
-      "invalid_below_price": 17.8882,
-      "target_price": 21.313600000000005,
-      "risk_reward_ratio": 2.000000000000002,
+      "last_close": 18.78,
+      "entry_zone_low": 18.4983,
+      "entry_zone_high": 19.1556,
+      "invalid_below_price": 17.653200000000002,
+      "target_price": 21.033600000000003,
+      "risk_reward_ratio": 2.000000000000003,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 28.9,
@@ -794,8 +794,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 41.213336275965,
-        "volatility_20d": 0.251982098476886
+        "rsi14": 38.63607279949145,
+        "volatility_20d": 0.26367229537946224
       }
     },
     {
@@ -807,12 +807,12 @@
       "action": "SENAL_CADUCADA",
       "reason": "Cluster de 2026-10-27, demasiado antiguo (64 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 13.4,
-      "entry_zone_low": 13.199,
-      "entry_zone_high": 13.668000000000001,
-      "invalid_below_price": 12.596,
-      "target_price": 15.008000000000003,
-      "risk_reward_ratio": 2.0000000000000013,
+      "last_close": 13.26,
+      "entry_zone_low": 13.0611,
+      "entry_zone_high": 13.5252,
+      "invalid_below_price": 12.4644,
+      "target_price": 14.8512,
+      "risk_reward_ratio": 2.000000000000001,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 27.9,
@@ -854,8 +854,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 42.69219717590641,
-        "volatility_20d": 0.33037698296006573
+        "rsi14": 40.41028497558917,
+        "volatility_20d": 0.33209110158704935
       }
     }
   ],
@@ -863,7 +863,7 @@
   "diagnostics": {
     "universe_source": "wikipedia",
     "universe_count": 503,
-    "elapsed_ms": 65934,
+    "elapsed_ms": 64679,
     "cache_only": false,
     "bootstrap_signals": false,
     "companies_with_buys": 64,
@@ -871,8 +871,8 @@
     "signals_fresh": 0,
     "portfolio_entry_count": 0,
     "price_download_failed": 0,
-    "filings_seen": 6633,
-    "filings_fetched": 1,
+    "filings_seen": 6641,
+    "filings_fetched": 8,
     "missing_cik": 0,
     "scanned": 503,
     "reentry_blocked_count": 0,
