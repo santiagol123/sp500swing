@@ -1,9 +1,9 @@
 {
   "workspace": "momentum",
   "created_at": "2026-07-31T20:55:47.290Z",
-  "updated_at": "2026-12-31T08:32:41.135Z",
+  "updated_at": "2026-12-31T20:40:07.984Z",
   "initial_equity": 100000,
-  "cash": 63582.905407813254,
+  "cash": 69266.55540781326,
   "positions": [
     {
       "ticker": "WBD",
@@ -41,10 +41,10 @@
       "cost_basis": 5859.75,
       "stop_price": 111.8869,
       "target_price": 121.4411,
-      "last_price": 115.62,
-      "last_marked_date": "2026-12-30",
-      "unrealized_pnl": 23.02,
-      "unrealized_pct": 0.004431,
+      "last_price": 114.37,
+      "last_marked_date": "2026-12-31",
+      "unrealized_pnl": -40.58,
+      "unrealized_pct": -0.006429,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -66,10 +66,10 @@
       "cost_basis": 5859.75,
       "stop_price": 501.0368,
       "target_price": 543.8208,
-      "last_price": 512.19,
-      "last_marked_date": "2026-12-30",
-      "unrealized_pnl": -40.19,
-      "unrealized_pct": -0.006363,
+      "last_price": 506.855,
+      "last_marked_date": "2026-12-31",
+      "unrealized_pnl": -100.81,
+      "unrealized_pct": -0.016713,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -91,10 +91,10 @@
       "cost_basis": 5856.44,
       "stop_price": 131.5116,
       "target_price": 142.7415,
-      "last_price": 134.86,
-      "last_marked_date": "2026-12-30",
-      "unrealized_pnl": -21.96,
-      "unrealized_pct": -0.003252,
+      "last_price": 133,
+      "last_marked_date": "2026-12-31",
+      "unrealized_pnl": -102.43,
+      "unrealized_pct": -0.016999,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -103,31 +103,6 @@
         "rsi14": 68.760494,
         "macd_hist": 0.074966,
         "macd_hist_slope": 0.061129
-      }
-    },
-    {
-      "ticker": "TRGP",
-      "name": "Targa Resources",
-      "sector": "Energy",
-      "family": "LEADER_CONTINUATION",
-      "entry_date": "2026-12-29",
-      "entry_price": 320.34,
-      "qty": 18.262777,
-      "cost_basis": 5853.22,
-      "stop_price": 311.3705,
-      "target_price": 337.9587,
-      "last_price": 318.68,
-      "last_marked_date": "2026-12-30",
-      "unrealized_pnl": -33.24,
-      "unrealized_pct": -0.005182,
-      "max_loss_stop_applied": false,
-      "stop_loss_pct": null,
-      "signal_event_date": null,
-      "signal_meta": {
-        "rank_today": 19,
-        "rsi14": 63.703646,
-        "macd_hist": 1.635833,
-        "macd_hist_slope": 0.256254
       }
     },
     {
@@ -141,10 +116,10 @@
       "cost_basis": 4877.69,
       "stop_price": 208.7516,
       "target_price": 226.5771,
-      "last_price": 214.3,
-      "last_marked_date": "2026-12-30",
-      "unrealized_pnl": -13,
-      "unrealized_pct": -0.002165,
+      "last_price": 213.81,
+      "last_marked_date": "2026-12-31",
+      "unrealized_pnl": -24.12,
+      "unrealized_pct": -0.004447,
       "max_loss_stop_applied": false,
       "stop_loss_pct": null,
       "signal_event_date": null,
@@ -1404,6 +1379,32 @@
         "macd_hist": 0.042453,
         "macd_hist_slope": 0.04456
       }
+    },
+    {
+      "ticker": "TRGP",
+      "name": "Targa Resources",
+      "sector": "Energy",
+      "family": "LEADER_CONTINUATION",
+      "entry_date": "2026-12-29",
+      "entry_price": 320.34,
+      "exit_date": "2026-12-31",
+      "exit_price": 311.3705,
+      "exit_reason": "STOP",
+      "qty": 18.262777,
+      "cost_basis": 5853.22,
+      "proceeds": 5683.65,
+      "pnl": -169.57,
+      "pnl_pct": -0.028971,
+      "r_multiple": -1,
+      "hold_days": 2,
+      "stop_price": 311.3705,
+      "target_price": 337.9587,
+      "signal_meta": {
+        "rank_today": 19,
+        "rsi14": 63.703646,
+        "macd_hist": 1.635833,
+        "macd_hist_slope": 0.256254
+      }
     }
   ],
   "equity_curve": [
@@ -2012,9 +2013,15 @@
       "equity": 97723.23,
       "cash": 63582.91,
       "open_positions": 6
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 97371.08,
+      "cash": 69266.56,
+      "open_positions": 5
     }
   ],
-  "tracked_days": 101,
-  "last_market_date": "2026-12-30",
+  "tracked_days": 102,
+  "last_market_date": "2026-12-31",
   "rejected_signal_observations": []
 }
