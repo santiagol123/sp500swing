@@ -1,5 +1,5 @@
 {
-  "computed_at": "2026-12-31T18:54:58.779Z",
+  "computed_at": "2027-01-01T00:50:41.461Z",
   "market_date": "2026-12-31",
   "signals": [
     {
@@ -9,14 +9,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-25, demasiado antiguo (36 dias > 15)",
+      "reason": "Cluster de 2026-11-25, demasiado antiguo (37 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 238.83,
-      "entry_zone_low": 235.24755000000002,
-      "entry_zone_high": 243.60660000000001,
-      "invalid_below_price": 212.55870000000002,
-      "target_price": 291.37260000000003,
-      "risk_reward_ratio": 2,
+      "last_close": 239.46,
+      "entry_zone_low": 235.8681,
+      "entry_zone_high": 244.2492,
+      "invalid_below_price": 213.1194,
+      "target_price": 292.1412,
+      "risk_reward_ratio": 2.0000000000000004,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 60,
@@ -26,7 +26,7 @@
         "total_value_usd": 53293152,
         "first_buy": "2026-11-09",
         "last_buy": "2026-11-25",
-        "stale_days": 36,
+        "stale_days": 37,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -72,8 +72,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 46.39309618465695,
-        "volatility_20d": 0.8442578628997145
+        "rsi14": 46.5873828365438,
+        "volatility_20d": 0.8434864957279408
       }
     },
     {
@@ -83,14 +83,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-25, demasiado antiguo (36 dias > 15)",
+      "reason": "Cluster de 2026-11-25, demasiado antiguo (37 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 323.42,
-      "entry_zone_low": 318.56870000000004,
-      "entry_zone_high": 329.88840000000005,
-      "invalid_below_price": 304.0148,
-      "target_price": 362.23040000000003,
-      "risk_reward_ratio": 1.9999999999999982,
+      "last_close": 324.49,
+      "entry_zone_low": 319.62265,
+      "entry_zone_high": 330.9798,
+      "invalid_below_price": 305.0206,
+      "target_price": 363.4288,
+      "risk_reward_ratio": 2.0000000000000013,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 52.8,
@@ -100,7 +100,7 @@
         "total_value_usd": 820479,
         "first_buy": "2026-11-16",
         "last_buy": "2026-11-25",
-        "stale_days": 36,
+        "stale_days": 37,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -160,8 +160,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 43.628996399731264,
-        "volatility_20d": 0.4080167092591611
+        "rsi14": 44.12519670639533,
+        "volatility_20d": 0.4061371675103586
       }
     },
     {
@@ -171,14 +171,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-10-26, demasiado antiguo (66 dias > 15)",
+      "reason": "Cluster de 2026-10-26, demasiado antiguo (67 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 232.52,
-      "entry_zone_low": 229.03220000000002,
-      "entry_zone_high": 237.1704,
-      "invalid_below_price": 218.5688,
-      "target_price": 260.42240000000004,
-      "risk_reward_ratio": 2.0000000000000018,
+      "last_close": 234.04,
+      "entry_zone_low": 230.52939999999998,
+      "entry_zone_high": 238.7208,
+      "invalid_below_price": 219.99759999999998,
+      "target_price": 262.1248,
+      "risk_reward_ratio": 1.9999999999999996,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -188,7 +188,7 @@
         "total_value_usd": 3200889,
         "first_buy": "2026-10-26",
         "last_buy": "2026-10-26",
-        "stale_days": 66,
+        "stale_days": 67,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -220,8 +220,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 50.81674481752899,
-        "volatility_20d": 0.4118004228736351
+        "rsi14": 52.00697457989514,
+        "volatility_20d": 0.41368417202978836
       }
     },
     {
@@ -231,14 +231,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-17, demasiado antiguo (44 dias > 15)",
+      "reason": "Cluster de 2026-11-17, demasiado antiguo (45 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 158.305,
-      "entry_zone_low": 155.930425,
-      "entry_zone_high": 161.4711,
-      "invalid_below_price": 148.8067,
-      "target_price": 177.30160000000004,
-      "risk_reward_ratio": 2.0000000000000018,
+      "last_close": 158.98,
+      "entry_zone_low": 156.59529999999998,
+      "entry_zone_high": 162.15959999999998,
+      "invalid_below_price": 149.44119999999998,
+      "target_price": 178.0576,
+      "risk_reward_ratio": 1.9999999999999998,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -248,7 +248,7 @@
         "total_value_usd": 2008915,
         "first_buy": "2026-10-30",
         "last_buy": "2026-11-17",
-        "stale_days": 44,
+        "stale_days": 45,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -294,8 +294,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 42.531366720174425,
-        "volatility_20d": 0.3051016437349373
+        "rsi14": 43.54755195149718,
+        "volatility_20d": 0.30363452806556557
       }
     },
     {
@@ -305,14 +305,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-12-14, demasiado antiguo (17 dias > 15)",
+      "reason": "Cluster de 2026-12-14, demasiado antiguo (18 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 90.835,
-      "entry_zone_low": 89.47247499999999,
-      "entry_zone_high": 92.65169999999999,
-      "invalid_below_price": 85.38489999999999,
-      "target_price": 101.7352,
-      "risk_reward_ratio": 1.9999999999999993,
+      "last_close": 91.16,
+      "entry_zone_low": 89.7926,
+      "entry_zone_high": 92.9832,
+      "invalid_below_price": 85.6904,
+      "target_price": 102.09920000000001,
+      "risk_reward_ratio": 2.0000000000000018,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 50,
@@ -322,7 +322,7 @@
         "total_value_usd": 2053274,
         "first_buy": "2026-11-19",
         "last_buy": "2026-12-14",
-        "stale_days": 17,
+        "stale_days": 18,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -368,8 +368,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 52.73550030551803,
-        "volatility_20d": 0.23317965295092588
+        "rsi14": 53.581077676863565,
+        "volatility_20d": 0.24069792483867553
       }
     },
     {
@@ -379,14 +379,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-24, demasiado antiguo (37 dias > 15)",
+      "reason": "Cluster de 2026-11-24, demasiado antiguo (38 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 72.66,
-      "entry_zone_low": 71.5701,
-      "entry_zone_high": 74.11319999999999,
-      "invalid_below_price": 68.3004,
-      "target_price": 81.3792,
-      "risk_reward_ratio": 2.0000000000000018,
+      "last_close": 72.65,
+      "entry_zone_low": 71.56025000000001,
+      "entry_zone_high": 74.10300000000001,
+      "invalid_below_price": 68.291,
+      "target_price": 81.36800000000001,
+      "risk_reward_ratio": 1.999999999999998,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 38.3,
@@ -396,7 +396,7 @@
         "total_value_usd": 1629991,
         "first_buy": "2026-11-19",
         "last_buy": "2026-11-24",
-        "stale_days": 37,
+        "stale_days": 38,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -428,8 +428,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 54.218336049905204,
-        "volatility_20d": 0.2680862520088929
+        "rsi14": 54.17964913595038,
+        "volatility_20d": 0.26821627966459766
       }
     },
     {
@@ -439,14 +439,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-12, demasiado antiguo (49 dias > 15)",
+      "reason": "Cluster de 2026-11-12, demasiado antiguo (50 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 566.77,
-      "entry_zone_low": 558.26845,
-      "entry_zone_high": 578.1054,
-      "invalid_below_price": 532.7638,
-      "target_price": 634.7824,
-      "risk_reward_ratio": 1.9999999999999996,
+      "last_close": 567.74,
+      "entry_zone_low": 559.2239,
+      "entry_zone_high": 579.0948,
+      "invalid_below_price": 533.6756,
+      "target_price": 635.8688000000001,
+      "risk_reward_ratio": 2.000000000000003,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 32.8,
@@ -456,7 +456,7 @@
         "total_value_usd": 829025,
         "first_buy": "2026-11-02",
         "last_buy": "2026-11-12",
-        "stale_days": 49,
+        "stale_days": 50,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -488,8 +488,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 46.234048379558445,
-        "volatility_20d": 0.41530620550292374
+        "rsi14": 46.54269554495307,
+        "volatility_20d": 0.4147311244376569
       }
     },
     {
@@ -499,14 +499,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-11-06, demasiado antiguo (55 dias > 15)",
+      "reason": "Cluster de 2026-11-06, demasiado antiguo (56 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 85.08,
-      "entry_zone_low": 83.8038,
-      "entry_zone_high": 86.7816,
-      "invalid_below_price": 79.9752,
-      "target_price": 95.28960000000001,
-      "risk_reward_ratio": 2.0000000000000027,
+      "last_close": 85.27,
+      "entry_zone_low": 83.99095,
+      "entry_zone_high": 86.9754,
+      "invalid_below_price": 80.15379999999999,
+      "target_price": 95.50240000000001,
+      "risk_reward_ratio": 1.9999999999999993,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 32.1,
@@ -516,7 +516,7 @@
         "total_value_usd": 758960,
         "first_buy": "2026-11-03",
         "last_buy": "2026-11-06",
-        "stale_days": 55,
+        "stale_days": 56,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -548,8 +548,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 39.83864862013909,
-        "volatility_20d": 0.37254312666186934
+        "rsi14": 40.20192686382859,
+        "volatility_20d": 0.37191518565088555
       }
     },
     {
@@ -559,14 +559,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-12-09, demasiado antiguo (22 dias > 15)",
+      "reason": "Cluster de 2026-12-09, demasiado antiguo (23 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 18.56,
-      "entry_zone_low": 18.281599999999997,
-      "entry_zone_high": 18.9312,
-      "invalid_below_price": 17.446399999999997,
-      "target_price": 20.787200000000002,
-      "risk_reward_ratio": 1.9999999999999987,
+      "last_close": 18.63,
+      "entry_zone_low": 18.35055,
+      "entry_zone_high": 19.0026,
+      "invalid_below_price": 17.512199999999996,
+      "target_price": 20.8656,
+      "risk_reward_ratio": 1.999999999999997,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 28.9,
@@ -576,7 +576,7 @@
         "total_value_usd": 508745,
         "first_buy": "2026-11-11",
         "last_buy": "2026-12-09",
-        "stale_days": 22,
+        "stale_days": 23,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -608,8 +608,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 36.47446233357428,
-        "volatility_20d": 0.26500504752938325
+        "rsi14": 37.13553531359828,
+        "volatility_20d": 0.264003643797336
       }
     },
     {
@@ -619,14 +619,14 @@
       "strategy": "insider",
       "family": "INSIDER_CLUSTER",
       "action": "SENAL_CADUCADA",
-      "reason": "Cluster de 2026-10-27, demasiado antiguo (65 dias > 15)",
+      "reason": "Cluster de 2026-10-27, demasiado antiguo (66 dias > 15)",
       "plan": "Solo seguimiento",
-      "last_close": 13.155,
-      "entry_zone_low": 12.957675,
-      "entry_zone_high": 13.418099999999999,
-      "invalid_below_price": 12.365699999999999,
-      "target_price": 14.733600000000001,
-      "risk_reward_ratio": 1.9999999999999998,
+      "last_close": 13.22,
+      "entry_zone_low": 13.021700000000001,
+      "entry_zone_high": 13.4844,
+      "invalid_below_price": 12.4268,
+      "target_price": 14.806400000000002,
+      "risk_reward_ratio": 2.0000000000000004,
       "size_pct": 0,
       "authorized": false,
       "opt_score": 27.9,
@@ -636,7 +636,7 @@
         "total_value_usd": 453555,
         "first_buy": "2026-10-26",
         "last_buy": "2026-10-27",
-        "stale_days": 65,
+        "stale_days": 66,
         "bootstrap_signal": false,
         "insiders": [
           {
@@ -668,8 +668,8 @@
             "has_10b5_1_plan": false
           }
         ],
-        "rsi14": 38.73791373280524,
-        "volatility_20d": 0.33220784753532695
+        "rsi14": 39.756439991397684,
+        "volatility_20d": 0.3320197301606212
       }
     }
   ],
@@ -677,16 +677,16 @@
   "diagnostics": {
     "universe_source": "wikipedia",
     "universe_count": 503,
-    "elapsed_ms": 66951,
+    "elapsed_ms": 72113,
     "cache_only": false,
     "bootstrap_signals": false,
-    "companies_with_buys": 61,
+    "companies_with_buys": 60,
     "clusters_found": 10,
     "signals_fresh": 0,
     "portfolio_entry_count": 0,
     "price_download_failed": 0,
-    "filings_seen": 6499,
-    "filings_fetched": 20,
+    "filings_seen": 6142,
+    "filings_fetched": 16,
     "missing_cik": 0,
     "scanned": 503,
     "reentry_blocked_count": 0,
